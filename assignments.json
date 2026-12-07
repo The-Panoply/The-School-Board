@@ -17,7 +17,8 @@
       "last_seen_in_digest": "2026-11-09",
       "family_completed_on": "2026-11-09",
       "school_confirmation": {
-        "state": "graded"
+        "state": "graded",
+        "as_of": "2026-11-17"
       },
       "action": "Check the school portal for details."
     },
@@ -41,7 +42,8 @@
       "importance": "high",
       "source": "School calendar",
       "school_confirmation": {
-        "state": "overdue_flag"
+        "state": "overdue_flag",
+        "as_of": "2026-11-17"
       },
       "action": "See the school portal for instructions."
     },
@@ -65,7 +67,8 @@
       "importance": "normal",
       "source": "School calendar",
       "school_confirmation": {
-        "state": "status_unverified"
+        "state": "status_unverified",
+        "as_of": "2026-11-18"
       },
       "action": "See the school portal for instructions."
     },
@@ -80,7 +83,8 @@
       "historical_only": true,
       "date_status": "Original recovery cutoff: November 19, 2026. Ms. Dineen expressly waived this for Janie on November 13. Historical reference only; new cutoff not set.",
       "school_confirmation": {
-        "state": "graded"
+        "state": "graded",
+        "as_of": "2026-11-09"
       },
       "action": "Check the school portal for details."
     },
@@ -95,7 +99,8 @@
       "historical_only": true,
       "date_status": "Original recovery cutoff: November 19, 2026. Ms. Dineen expressly waived this for Janie on November 13. Historical reference only; new cutoff not set.",
       "school_confirmation": {
-        "state": "graded"
+        "state": "graded",
+        "as_of": "2026-11-09"
       },
       "action": "Check the school portal for details."
     },
@@ -111,7 +116,8 @@
       "date_status": "Original recovery cutoff: November 19, 2026. Ms. Dineen expressly waived this for Janie on November 13. Historical reference only; new cutoff not set.",
       "teacher_excused_reported_on": "2026-11-16",
       "school_confirmation": {
-        "state": "reported_excused"
+        "state": "reported_excused",
+        "as_of": "2026-11-16"
       },
       "action": "Check the school portal for details."
     },
@@ -127,7 +133,8 @@
       "date_status": "Original recovery cutoff: November 19, 2026. Ms. Dineen expressly waived this for Janie on November 13. Historical reference only; new cutoff not set.",
       "teacher_excused_reported_on": "2026-11-16",
       "school_confirmation": {
-        "state": "reported_excused"
+        "state": "reported_excused",
+        "as_of": "2026-11-16"
       },
       "action": "Check the school portal for details."
     },
@@ -143,7 +150,8 @@
       "date_status": "Original recovery cutoff: November 19, 2026. Ms. Dineen expressly waived this for Janie on November 13. Historical reference only; new cutoff not set.",
       "teacher_excused_reported_on": "2026-11-16",
       "school_confirmation": {
-        "state": "reported_excused"
+        "state": "reported_excused",
+        "as_of": "2026-11-16"
       },
       "action": "Check the school portal for details."
     },
@@ -157,7 +165,8 @@
       "source": "School calendar and gradebook",
       "school_record_completed": true,
       "school_confirmation": {
-        "state": "submitted"
+        "state": "submitted",
+        "as_of": "2026-11-17"
       },
       "action": "Check the school portal for details."
     },
@@ -229,7 +238,8 @@
       "source": "School gradebook",
       "teacher_excused_reported_on": "2026-11-16",
       "school_confirmation": {
-        "state": "excused"
+        "state": "excused",
+        "as_of": "2026-11-17"
       },
       "action": "Check the school portal for details."
     },
@@ -243,7 +253,8 @@
       "source": "School gradebook",
       "teacher_excused_reported_on": "2026-11-16",
       "school_confirmation": {
-        "state": "excused"
+        "state": "excused",
+        "as_of": "2026-11-17"
       },
       "action": "Check the school portal for details."
     },
@@ -257,7 +268,8 @@
       "source": "School gradebook",
       "teacher_excused_reported_on": "2026-11-16",
       "school_confirmation": {
-        "state": "excused"
+        "state": "excused",
+        "as_of": "2026-11-17"
       },
       "action": "Check the school portal for details."
     },
@@ -270,7 +282,8 @@
       "importance": "normal",
       "source": "School gradebook",
       "school_confirmation": {
-        "state": "excused"
+        "state": "excused",
+        "as_of": "2026-11-17"
       },
       "action": "Check the school portal for details."
     },
@@ -314,7 +327,8 @@
       "source": "School calendar and gradebook",
       "date_status": "Schoology due Dec 1, 11:59 p.m.; ParentVUE due Nov 16; verify the conflict.",
       "school_confirmation": {
-        "state": "status_unverified"
+        "state": "status_unverified",
+        "as_of": "2026-11-18"
       },
       "action": "See the school portal for instructions."
     },
@@ -351,7 +365,8 @@
       "importance": "normal",
       "source": "School gradebook",
       "school_confirmation": {
-        "state": "excused"
+        "state": "excused",
+        "as_of": "2026-11-17"
       },
       "action": "Check the school portal for details."
     },
@@ -365,7 +380,8 @@
       "source": "School calendar and gradebook",
       "school_record_completed": true,
       "school_confirmation": {
-        "state": "submitted"
+        "state": "submitted",
+        "as_of": "2026-11-17"
       },
       "action": "Check the school portal for details."
     },
@@ -379,7 +395,8 @@
       "source": "School calendar and gradebook",
       "school_record_completed": true,
       "school_confirmation": {
-        "state": "submitted"
+        "state": "submitted",
+        "as_of": "2026-11-17"
       },
       "action": "Check the school portal for details."
     },
@@ -393,7 +410,8 @@
       "source": "School calendar",
       "school_record_completed": true,
       "school_confirmation": {
-        "state": "submitted"
+        "state": "submitted",
+        "as_of": "2026-11-17"
       },
       "action": "Check the school portal for details."
     },
@@ -407,7 +425,8 @@
       "source": "School gradebook",
       "school_record_completed": true,
       "school_confirmation": {
-        "state": "graded"
+        "state": "graded",
+        "as_of": "2026-11-17"
       },
       "action": "Check the school portal for details."
     },
@@ -421,7 +440,8 @@
       "source": "School calendar and gradebook",
       "school_record_completed": true,
       "school_confirmation": {
-        "state": "graded"
+        "state": "graded",
+        "as_of": "2026-11-17"
       },
       "action": "Check the school portal for details."
     },
@@ -434,7 +454,8 @@
       "importance": "normal",
       "source": "School gradebook",
       "school_confirmation": {
-        "state": "status_unverified"
+        "state": "status_unverified",
+        "as_of": "2026-11-18"
       },
       "action": "See the school portal for instructions."
     },
@@ -511,7 +532,8 @@
       "last_seen_in_digest": "2026-11-09",
       "review": "priority",
       "school_confirmation": {
-        "state": "not_submitted"
+        "state": "not_submitted",
+        "as_of": "2026-11-13"
       },
       "next": "Check the latest status or recovery instructions in the school portal."
     },
@@ -523,7 +545,8 @@
       "last_seen_in_digest": "2026-11-09",
       "review": "reconcile",
       "school_confirmation": {
-        "state": "graded"
+        "state": "graded",
+        "as_of": "2026-11-13"
       },
       "next": "Check the latest status or recovery instructions in the school portal."
     },
@@ -535,7 +558,8 @@
       "last_seen_in_digest": "2026-11-09",
       "review": "reconcile",
       "school_confirmation": {
-        "state": "reported_excused"
+        "state": "reported_excused",
+        "as_of": "2026-11-13"
       },
       "next": "Check the latest status or recovery instructions in the school portal."
     },
@@ -547,7 +571,8 @@
       "last_seen_in_digest": "2026-11-09",
       "review": "priority",
       "school_confirmation": {
-        "state": "not_submitted"
+        "state": "not_submitted",
+        "as_of": "2026-11-13"
       },
       "next": "Check the latest status or recovery instructions in the school portal."
     },
@@ -571,7 +596,8 @@
       "recovery_deadline_status": "superseded_for_janie",
       "recovery_update_as_of": "2026-11-13",
       "school_confirmation": {
-        "state": "graded"
+        "state": "graded",
+        "as_of": "2026-11-09"
       },
       "next": "Check the latest status or recovery instructions in the school portal."
     },
@@ -586,7 +612,8 @@
       "recovery_deadline_status": "superseded_for_janie",
       "recovery_update_as_of": "2026-11-13",
       "school_confirmation": {
-        "state": "graded"
+        "state": "graded",
+        "as_of": "2026-11-09"
       },
       "next": "Check the latest status or recovery instructions in the school portal."
     },
@@ -602,7 +629,8 @@
       "recovery_deadline_status": "superseded_for_janie",
       "recovery_update_as_of": "2026-11-13",
       "school_confirmation": {
-        "state": "reported_excused"
+        "state": "reported_excused",
+        "as_of": "2026-11-16"
       },
       "next": "Check the latest status or recovery instructions in the school portal."
     },
@@ -618,7 +646,8 @@
       "recovery_deadline_status": "superseded_for_janie",
       "recovery_update_as_of": "2026-11-13",
       "school_confirmation": {
-        "state": "reported_excused"
+        "state": "reported_excused",
+        "as_of": "2026-11-16"
       },
       "next": "Check the latest status or recovery instructions in the school portal."
     },
@@ -634,7 +663,8 @@
       "recovery_deadline_status": "superseded_for_janie",
       "recovery_update_as_of": "2026-11-13",
       "school_confirmation": {
-        "state": "reported_excused"
+        "state": "reported_excused",
+        "as_of": "2026-11-16"
       },
       "next": "Check the latest status or recovery instructions in the school portal."
     },
@@ -646,7 +676,8 @@
       "last_seen_in_digest": "2026-11-09",
       "review": "reconcile",
       "school_confirmation": {
-        "state": "teacher_correction_pending"
+        "state": "teacher_correction_pending",
+        "as_of": "2026-11-13"
       },
       "next": "Check the latest status or recovery instructions in the school portal."
     },
@@ -658,7 +689,8 @@
       "last_seen_in_digest": "2026-11-09",
       "review": "reconcile",
       "school_confirmation": {
-        "state": "not_submitted"
+        "state": "not_submitted",
+        "as_of": "2026-11-17"
       },
       "next": "Check the latest status or recovery instructions in the school portal."
     },
@@ -707,7 +739,8 @@
       "family_completed_on": "2026-11-14",
       "review": "priority",
       "school_confirmation": {
-        "state": "graded"
+        "state": "graded",
+        "as_of": "2026-11-17"
       },
       "next": "Check the latest status or recovery instructions in the school portal."
     },
@@ -719,7 +752,8 @@
       "source": "School calendar",
       "review": "priority",
       "school_confirmation": {
-        "state": "overdue_flag"
+        "state": "overdue_flag",
+        "as_of": "2026-11-17"
       },
       "next": "Check the latest status or recovery instructions in the school portal."
     },
@@ -731,7 +765,8 @@
       "source": "School calendar",
       "review": "reconcile",
       "school_confirmation": {
-        "state": "overdue_flag"
+        "state": "overdue_flag",
+        "as_of": "2026-11-17"
       },
       "next": "Check the latest status or recovery instructions in the school portal."
     },
@@ -743,7 +778,8 @@
       "source": "School gradebook",
       "review": "reconcile",
       "school_confirmation": {
-        "state": "not_graded"
+        "state": "not_graded",
+        "as_of": "2026-11-18"
       },
       "next": "Check the latest status or recovery instructions in the school portal."
     }
