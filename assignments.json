@@ -1,7 +1,10 @@
 {
   "version": 1,
-  "snapshot": "2026-11-18",
-  "source_note": "Janie-only reviewed snapshot from authenticated ParentVUE Q2 grade summaries and selected assignment details observed Nov 13, 2026, plus Schoology parent Home activity/events observed Nov 13 and existing authenticated assignment-detail observations from Nov 12. This is a bounded, partial snapshot: Schoology course-by-course assignment pages and announcements were not all inspected. Older Schoology email flags remain flags, not proof of missing work. Today & Tomorrow past-dated items stay in place with Needs Follow-up until family action. Five Algebra 1 assignments with Nov 19 recovery opportunities are also listed in Overdue using their original due dates and last observed statuses; their recovery cutoffs remain on the horizon. Each is one assignment shown in two views. ParentVUE item statuses shown here were last observed Nov 9 and have not been rechecked since. | Nov17 authenticated ParentVUE seven-course Q2 summary and selected ParentVUE/Schoology assignment details (ASG-097–114). Partial review, not complete school synchronization. Overdue flags and blank submission panes alone do not prove missing work. | Nov 18 23:35 EST update from partial ParentVUE seven-course working-grade summary plus specific ParentVUE and Schoology item pages (ASG-115–118); current school-status review is not comprehensive.",
+  "snapshot": "2026-12-07",
+  "site_updated_on": "2026-12-07",
+  "source_note": "The board lists schoolwork dates and general next steps; consult the school portal for grades.",
+  "editorial_updated_on": "2026-12-07",
+  "site_update_date_rule": "Update site_updated_on whenever HTML, JSON, or other published website files change; snapshot remains the date school records were actually checked.",
   "upcoming": [
     {
       "id": "biology-4",
@@ -10,21 +13,13 @@
       "title": "Unit 4 Test",
       "type": "Test",
       "importance": "high",
-      "action": "Completed November 9 (family report). Confirm the school record only if reconciliation is needed.",
-      "detail": "Scheduled Biology Unit 4 assessment. Family reports Janie completed it on November 9, 2026; the school record has not been independently reconciled. ParentVUE Recent History separately lists “Unit 4 Summative” due Nov 6, score 24/27, while Schoology/website observation is Unit 4 Test dated Nov 9 with the same 24/27. Same assessment is plausible but title/date discrepancy remains unresolved. (SCHOOL-046; ASG-066) | Nov17 ParentVUE 24.75/27, 91.7%; Schoology overview 24 with denominator unavailable. Source date/title match unverified.",
-      "source": "both",
+      "source": "School calendar and gradebook",
       "last_seen_in_digest": "2026-11-09",
       "family_completed_on": "2026-11-09",
-      "family_completion_basis": "Family progress update received November 10, 2026. Reported completion is not independently verified against school records.",
       "school_confirmation": {
-        "state": "graded",
-        "label": "ParentVUE Unit 4 24.75/27 (91.7%) · Nov17",
-        "as_of": "2026-11-17",
-        "source": "Authenticated ParentVUE; Schoology overview",
-        "note": "ParentVUE Nov6 record 24.75/27; Schoology overview 24 (denominator not available); prior family website dated Nov9. Identity/date rounding not fully reconciled."
+        "state": "graded"
       },
-      "source_ref": "ASG-114",
-      "school_result_recorded": true
+      "action": "Check the school portal for details."
     },
     {
       "id": "english-reassessment",
@@ -33,10 +28,9 @@
       "title": "Optional Q1 Essay Reassessment",
       "type": "Optional",
       "importance": "high",
-      "action": "Check whether this is worth pursuing and whether the prerequisites are complete.",
-      "detail": "Schoology calendar: all prerequisite steps before 3 PM Nov 9; passage from A Wizard of Earthsea chapters 7–10.",
-      "source": "both",
-      "last_seen_in_digest": "2026-11-09"
+      "source": "School calendar and gradebook",
+      "last_seen_in_digest": "2026-11-09",
+      "action": "See the school portal for instructions."
     },
     {
       "id": "photo-pinhole-research",
@@ -45,18 +39,11 @@
       "title": "Pinhole Research — Slide Work",
       "type": "Assignment",
       "importance": "high",
-      "action": "Check slide progress; if caught up, select four pinhole pictures and write briefly about them as directed.",
-      "detail": "The November 12 Schoology digest lists Pinhole Research Assignment — Slide work day. No submission or grading confirmation. Listed date and time are from the daily digest. | Schoology item 8648281123 due Nov12 at 11:59 p.m.; Nov17 Schoology 5-day overdue flag and Grade N/A, no visible submission row.",
-      "source": "Schoology daily digest",
-      "source_ref": "JDL-0007; EMAIL-029; ASG-099",
-      "source_status": "scheduled; completion unverified",
+      "source": "School calendar",
       "school_confirmation": {
-        "state": "overdue_flag",
-        "label": "Schoology overdue flag; Grade N/A · Nov17",
-        "as_of": "2026-11-17",
-        "source": "Authenticated Schoology parent view",
-        "note": "Five-day overdue flag Nov17; Grade N/A and blank submissions pane, so actual submission uncertain."
-      }
+        "state": "overdue_flag"
+      },
+      "action": "See the school portal for instructions."
     },
     {
       "id": "photo-retakes",
@@ -65,10 +52,9 @@
       "title": "Underclass Picture Retakes",
       "type": "Event",
       "importance": "info",
-      "action": "Only needs attention if a retake is wanted.",
-      "detail": "Calendar shows a picture-retake entry at 8 AM.",
-      "source": "both",
-      "last_seen_in_digest": "2026-11-09"
+      "source": "School calendar and gradebook",
+      "last_seen_in_digest": "2026-11-09",
+      "action": "See the school portal for instructions."
     },
     {
       "id": "algebra-3-quiz",
@@ -77,18 +63,11 @@
       "title": "Unit 3 Quiz (Period 1)",
       "type": "Quiz",
       "importance": "normal",
-      "action": "ParentVUE lists the Unit 3 formative quiz for Nov 18 (100 points). Verify whether it took place; no grade or submission status was visible.",
-      "detail": "Earlier Janie-specific Schoology digest listed Unit 3 Quiz for Period 1 on Nov 18. On Nov 18 ParentVUE Upcoming lists U3 Quiz as a 100-point formative on Nov 18 without score or submission status. A separate Schoology Nov 19 event says Period 8, which does not match Janie's verified Period 1. Do not create an additional Nov 19 deadline or infer completion. (JDL-0008; ASG-118)",
-      "source": "Schoology daily digest",
-      "source_ref": "JDL-0008; EMAIL-029; ASG-118",
-      "source_status": "ParentVUE Nov 18 upcoming formative, completion unverified; Nov 19 Schoology event concerns another section (Pd8).",
+      "source": "School calendar",
       "school_confirmation": {
-        "state": "status_unverified",
-        "label": "ParentVUE Nov 18 · completion not verified",
-        "as_of": "2026-11-18",
-        "source": "Authenticated ParentVUE and Schoology event observation Nov 18",
-        "note": "Nov 19 Schoology event is labeled Period 8, not Janie's verified Period 1. No submission or grade confirmed."
-      }
+        "state": "status_unverified"
+      },
+      "action": "See the school portal for instructions."
     },
     {
       "id": "algebra-u2-retake-nov19",
@@ -97,20 +76,13 @@
       "title": "Unit 2 Test — Retake Deadline",
       "type": "Recovery deadline",
       "importance": "high",
-      "action": "Historical November 19 recovery cutoff, waived for Janie by Ms. Dineen on Nov 13. Use the revised test-corrections plan; this is not an active deadline.",
-      "detail": "Original Unit 2 Test due Oct 29; ParentVUE showed 66/100 graded on Nov 9 (not missing). The former Nov 19 cutoff was waived for Janie by teacher on Nov 13; corrections remain useful, but completion remains unverified.",
-      "source": "Teacher / ParentVUE",
-      "source_ref": "JDL-0001",
-      "source_status": "Historical recovery window — teacher-approved waiver Nov 13",
+      "source": "School gradebook",
       "historical_only": true,
       "date_status": "Original recovery cutoff: November 19, 2026. Ms. Dineen expressly waived this for Janie on November 13. Historical reference only; new cutoff not set.",
       "school_confirmation": {
-        "state": "graded",
-        "label": "Graded 66/100 • ParentVUE Nov 9",
-        "as_of": "2026-11-09",
-        "source": "ParentVUE",
-        "note": "Source-specific status at the stated observation date; not a live gradebook or family completion."
-      }
+        "state": "graded"
+      },
+      "action": "Check the school portal for details."
     },
     {
       "id": "algebra-u2-slope-corrections",
@@ -119,20 +91,13 @@
       "title": "Unit 2 Slope Quiz — Corrections Cutoff",
       "type": "Recovery deadline",
       "importance": "high",
-      "action": "Historical November 19 recovery cutoff, waived for Janie by Ms. Dineen on Nov 13. Use the revised test-corrections plan; this is not an active deadline.",
-      "detail": "Original Unit 2 Slope Quiz due Oct 21; ParentVUE showed 50/100 graded on Nov 9 (not missing). The former Nov 19 cutoff was waived by the teacher for Janie on Nov 13. Correction status unverified.",
-      "source": "Teacher / ParentVUE",
-      "source_ref": "JDL-0002",
-      "source_status": "Historical recovery window — teacher-approved waiver Nov 13",
+      "source": "School gradebook",
       "historical_only": true,
       "date_status": "Original recovery cutoff: November 19, 2026. Ms. Dineen expressly waived this for Janie on November 13. Historical reference only; new cutoff not set.",
       "school_confirmation": {
-        "state": "graded",
-        "label": "Graded 50/100 • ParentVUE Nov 9",
-        "as_of": "2026-11-09",
-        "source": "ParentVUE",
-        "note": "Source-specific status at the stated observation date; not a live gradebook or family completion."
-      }
+        "state": "graded"
+      },
+      "action": "Check the school portal for details."
     },
     {
       "id": "algebra-parallel-perp-hw",
@@ -141,22 +106,14 @@
       "title": "Parallel & Perpendicular Lines Homework — Full-Credit Cutoff",
       "type": "Recovery deadline",
       "importance": "high",
-      "action": "Teacher reportedly excused this previously missing item; no catch-up work requested. Await school verification.",
-      "detail": "Original due date Oct 27; ParentVUE showed Not Turned In, 0/1 on Nov 9. The former Nov 19 full-credit cutoff was waived for Janie on Nov 13; homework may be excused if agreed. Later status unverified.",
-      "source": "Teacher / ParentVUE",
-      "source_ref": "JDL-0003",
-      "source_status": "Historical recovery window — teacher-approved waiver Nov 13 Nov 16 parent report: teacher excused previously missing Algebra homework/quizzes; exact ParentVUE item status still to verify.",
+      "source": "School gradebook",
       "historical_only": true,
       "date_status": "Original recovery cutoff: November 19, 2026. Ms. Dineen expressly waived this for Janie on November 13. Historical reference only; new cutoff not set.",
-      "school_confirmation": {
-        "state": "reported_excused",
-        "label": "Excused by teacher — parent report Nov 16",
-        "as_of": "2026-11-16",
-        "source": "Parent report of Ms. Dineen telephone call",
-        "note": "Heather reports Ms. Dineen excused previously missing homework/quizzes on Nov 16. The original Not Turned In/0 observation was made earlier; exact item-level school excusal has not been independently verified."
-      },
       "teacher_excused_reported_on": "2026-11-16",
-      "teacher_excusal_basis": "Parent report of teacher call (HIN-0003); awaiting item-by-item ParentVUE verification."
+      "school_confirmation": {
+        "state": "reported_excused"
+      },
+      "action": "Check the school portal for details."
     },
     {
       "id": "algebra-u2-linear-functions-review",
@@ -165,22 +122,14 @@
       "title": "Unit 2 Linear Functions Review — Full-Credit Cutoff",
       "type": "Recovery deadline",
       "importance": "high",
-      "action": "Teacher reportedly excused this previously missing item; no catch-up work requested. Await school verification.",
-      "detail": "Original due date Oct 27; ParentVUE showed Not Turned In, 0/1 on Nov 9. The former Nov 19 full-credit cutoff was waived for Janie on Nov 13; homework/quiz may be excused if agreed. Later status unverified.",
-      "source": "Teacher / ParentVUE",
-      "source_ref": "JDL-0004",
-      "source_status": "Historical recovery window — teacher-approved waiver Nov 13 Nov 16 parent report: teacher excused previously missing Algebra homework/quizzes; exact ParentVUE item status still to verify.",
+      "source": "School gradebook",
       "historical_only": true,
       "date_status": "Original recovery cutoff: November 19, 2026. Ms. Dineen expressly waived this for Janie on November 13. Historical reference only; new cutoff not set.",
-      "school_confirmation": {
-        "state": "reported_excused",
-        "label": "Excused by teacher — parent report Nov 16",
-        "as_of": "2026-11-16",
-        "source": "Parent report of Ms. Dineen telephone call",
-        "note": "Heather reports Ms. Dineen excused previously missing homework/quizzes on Nov 16. The original Not Turned In/0 observation was made earlier; exact item-level school excusal has not been independently verified."
-      },
       "teacher_excused_reported_on": "2026-11-16",
-      "teacher_excusal_basis": "Parent report of teacher call (HIN-0003); awaiting item-by-item ParentVUE verification."
+      "school_confirmation": {
+        "state": "reported_excused"
+      },
+      "action": "Check the school portal for details."
     },
     {
       "id": "algebra-u2-d4-practice",
@@ -189,22 +138,14 @@
       "title": "Unit 2 Day 4 Practice Quiz — Full-Credit Cutoff",
       "type": "Recovery deadline",
       "importance": "high",
-      "action": "Teacher reportedly excused this previously missing item; no catch-up work requested. Await school verification.",
-      "detail": "Original due date Oct 21; ParentVUE showed Not Turned In, 0/1 on Nov 9. The former Nov 19 full-credit cutoff was waived for Janie on Nov 13; homework/quiz may be excused if agreed. Later status unverified.",
-      "source": "Teacher / ParentVUE",
-      "source_ref": "JDL-0005",
-      "source_status": "Historical recovery window — teacher-approved waiver Nov 13 Nov 16 parent report: teacher excused previously missing Algebra homework/quizzes; exact ParentVUE item status still to verify.",
+      "source": "School gradebook",
       "historical_only": true,
       "date_status": "Original recovery cutoff: November 19, 2026. Ms. Dineen expressly waived this for Janie on November 13. Historical reference only; new cutoff not set.",
-      "school_confirmation": {
-        "state": "reported_excused",
-        "label": "Excused by teacher — parent report Nov 16",
-        "as_of": "2026-11-16",
-        "source": "Parent report of Ms. Dineen telephone call",
-        "note": "Heather reports Ms. Dineen excused previously missing homework/quizzes on Nov 16. The original Not Turned In/0 observation was made earlier; exact item-level school excusal has not been independently verified."
-      },
       "teacher_excused_reported_on": "2026-11-16",
-      "teacher_excusal_basis": "Parent report of teacher call (HIN-0003); awaiting item-by-item ParentVUE verification."
+      "school_confirmation": {
+        "state": "reported_excused"
+      },
+      "action": "Check the school portal for details."
     },
     {
       "id": "positive-posts",
@@ -213,18 +154,12 @@
       "title": "Positive Posts",
       "type": "Assignment",
       "importance": "normal",
-      "action": "Submitted on time in Schoology; grade pending.",
-      "detail": "Schoology assignment 8638370734: due Nov 19 at 11:59 p.m.; submitted on time Nov 5 at 2:16 p.m.; grade N/A. Schoology parent Home lists it as recently completed/submitted but not graded. ParentVUE shows a same-title row due Nov 3 and Not Graded. Whether the ParentVUE row is stale or separate is unresolved.",
-      "source": "Authenticated Schoology parent assignment page; ParentVUE comparison",
-      "source_ref": "SCHOOL-045, SCHOOL-047; ASG-056, ASG-071, ASG-074; ASG-100",
+      "source": "School calendar and gradebook",
+      "school_record_completed": true,
       "school_confirmation": {
-        "state": "submitted",
-        "label": "Submitted on time · Schoology Nov 17",
-        "as_of": "2026-11-17",
-        "source": "Authenticated Schoology parent view",
-        "note": "Schoology Grade N/A, submitted on time. ParentVUE Nov3 vs Schoology Nov19 due date unresolved."
+        "state": "submitted"
       },
-      "school_record_completed": true
+      "action": "Check the school portal for details."
     },
     {
       "id": "history-unit3-test",
@@ -233,11 +168,8 @@
       "title": "Unit 3 Test",
       "type": "Test",
       "importance": "normal",
-      "action": "Plan review and check any testing arrangements.",
-      "detail": "The Janie-specific November 12 Schoology digest lists World History Unit 3 Test on Nov 20, without a specific time. ParentVUE also lists “Unit 3 MC,” 100 points due Nov 20; Schoology calls it “Unit 3 Test.” Same date/course suggests a match, but title identity is unconfirmed; do not count twice. (SCHOOL-046; ASG-064)",
-      "source": "Schoology daily digest",
-      "source_ref": "JDL-0009; EMAIL-029",
-      "source_status": "scheduled; completion unverified"
+      "source": "School calendar",
+      "action": "See the school portal for instructions."
     },
     {
       "id": "biology-4-remediation",
@@ -246,13 +178,11 @@
       "title": "Unit 4 Remediation & Retake — Final Deadline",
       "type": "Optional recovery",
       "importance": "normal",
-      "action": "Historical Nov 23 optional Unit 4 remediation cutoff. Ms. Camire says Unit 4 went well and no remediation or retake is needed.",
-      "detail": "Original optional school remediation date was Nov 23. The teacher's Nov 13 guidance confirms Janie does not need Unit 4 remediation/retake. The old date is retained to document the teacher-approved exception.",
-      "source": "both",
+      "source": "School calendar and gradebook",
       "last_seen_in_digest": "2026-11-09",
       "historical_only": true,
       "date_status": "Original optional remediation cutoff: November 23, 2026. Not needed for Janie per teacher Nov 13.",
-      "source_status": "Optional recovery date — not required for Janie"
+      "action": "See the school portal for instructions."
     },
     {
       "id": "biology-5",
@@ -261,23 +191,21 @@
       "title": "Unit 5 Test",
       "type": "Test",
       "importance": "normal",
-      "action": "Prepare ahead of time; another Biology deadline falls the same day.",
-      "detail": "Scheduled summative assessment.",
-      "source": "both",
-      "last_seen_in_digest": "2026-11-09"
+      "source": "School calendar and gradebook",
+      "last_seen_in_digest": "2026-11-09",
+      "action": "See the school portal for instructions."
     },
     {
       "id": "thanksgiving",
       "date": "2026-11-25",
-      "end": "2026-11-27",
       "course": "School calendar",
       "title": "Thanksgiving Break — No School",
       "type": "Break",
       "importance": "info",
-      "action": "No school Nov 25–27.",
-      "detail": "Shown in Schoology calendar and digest.",
-      "source": "both",
-      "last_seen_in_digest": "2026-11-09"
+      "source": "School calendar and gradebook",
+      "last_seen_in_digest": "2026-11-09",
+      "end": "2026-11-27",
+      "action": "No school Nov 25–27."
     },
     {
       "id": "biology-5-remediation",
@@ -286,10 +214,10 @@
       "title": "Unit 5 Remediation & Retake — Final Deadline",
       "type": "Optional recovery",
       "importance": "normal",
+      "source": "School calendar",
+      "last_seen_in_digest": "2026-12-06",
       "action": "Check whether a worksheet or retake is needed after the test.",
-      "detail": "Optional deadline; applicability not confirmed.",
-      "source": "both",
-      "last_seen_in_digest": "2026-11-09"
+      "detail": "Optional."
     },
     {
       "id": "alg-u3d1-homework",
@@ -298,20 +226,12 @@
       "title": "U3D1 Homework",
       "type": "Assignment",
       "importance": "normal",
-      "action": "Excused in ParentVUE; no catch-up work needed.",
-      "detail": "Due Nov 6. ParentVUE Q2 course detail explicitly displayed Not Turned In; recent-history summary showed 0 out of 1. Due time and teacher comment were not displayed.",
-      "source": "ParentVUE current Q2 gradebook",
-      "source_ref": "SCHOOL-046; ASG-057; ASG-108",
-      "school_confirmation": {
-        "state": "excused",
-        "label": "Excused · ParentVUE Nov 17",
-        "as_of": "2026-11-17",
-        "source": "Authenticated ParentVUE assignment detail (Nov 17)",
-        "note": "Authenticated ParentVUE explicitly displays Excused; previous Not Turned In or upcoming status is historical."
-      },
+      "source": "School gradebook",
       "teacher_excused_reported_on": "2026-11-16",
-      "teacher_excusal_basis": "Parent report of teacher call (HIN-0003); awaiting item-by-item ParentVUE verification.",
-      "source_status": "Excused · verified ParentVUE Nov 17."
+      "school_confirmation": {
+        "state": "excused"
+      },
+      "action": "Check the school portal for details."
     },
     {
       "id": "alg-u3d2-homework",
@@ -320,20 +240,12 @@
       "title": "U3D2 Homework (DeltaMath)",
       "type": "Assignment",
       "importance": "normal",
-      "action": "Excused in ParentVUE; no catch-up work needed.",
-      "detail": "Due Nov 10. ParentVUE Q2 course detail explicitly displayed Not Turned In; recent-history summary showed 0 out of 1. Due time and teacher comment were not displayed.",
-      "source": "ParentVUE current Q2 gradebook",
-      "source_ref": "SCHOOL-046; ASG-058; ASG-109",
-      "school_confirmation": {
-        "state": "excused",
-        "label": "Excused · ParentVUE Nov 17",
-        "as_of": "2026-11-17",
-        "source": "Authenticated ParentVUE assignment detail (Nov 17)",
-        "note": "Authenticated ParentVUE explicitly displays Excused; previous Not Turned In or upcoming status is historical."
-      },
+      "source": "School gradebook",
       "teacher_excused_reported_on": "2026-11-16",
-      "teacher_excusal_basis": "Parent report of teacher call (HIN-0003); awaiting item-by-item ParentVUE verification.",
-      "source_status": "Excused · verified ParentVUE Nov 17."
+      "school_confirmation": {
+        "state": "excused"
+      },
+      "action": "Check the school portal for details."
     },
     {
       "id": "alg-u3d3-exit-ticket",
@@ -342,20 +254,12 @@
       "title": "U3D3 Exit Ticket — Domain & Range",
       "type": "Assignment",
       "importance": "normal",
-      "action": "Excused in ParentVUE; no catch-up work needed.",
-      "detail": "Due Nov 10. ParentVUE Q2 course detail explicitly displayed Not Turned In; recent-history summary showed 0 out of 1. Due time and teacher comment were not displayed.",
-      "source": "ParentVUE current Q2 gradebook",
-      "source_ref": "SCHOOL-046; ASG-059; ASG-110",
-      "school_confirmation": {
-        "state": "excused",
-        "label": "Excused · ParentVUE Nov 17",
-        "as_of": "2026-11-17",
-        "source": "Authenticated ParentVUE assignment detail (Nov 17)",
-        "note": "Authenticated ParentVUE explicitly displays Excused; previous Not Turned In or upcoming status is historical."
-      },
+      "source": "School gradebook",
       "teacher_excused_reported_on": "2026-11-16",
-      "teacher_excusal_basis": "Parent report of teacher call (HIN-0003); awaiting item-by-item ParentVUE verification.",
-      "source_status": "Excused · verified ParentVUE Nov 17."
+      "school_confirmation": {
+        "state": "excused"
+      },
+      "action": "Check the school portal for details."
     },
     {
       "id": "alg-u3d4-homework",
@@ -364,18 +268,11 @@
       "title": "U3 D4 Homework — Domain & Range",
       "type": "Assignment",
       "importance": "normal",
-      "action": "Excused in ParentVUE; no catch-up work needed.",
-      "detail": "ParentVUE lists this as upcoming, 1 point. No submission status or instructions were available in the summary. Teacher's Nov 13 accommodations make missing tests/corrections the current focus; homework/quiz excusals are offered but not yet confirmed.",
-      "source": "ParentVUE current Q2 gradebook",
-      "source_ref": "SCHOOL-046; ASG-060; ASG-112",
+      "source": "School gradebook",
       "school_confirmation": {
-        "state": "excused",
-        "label": "Excused · ParentVUE Nov 17",
-        "as_of": "2026-11-17",
-        "source": "Authenticated ParentVUE assignment detail (Nov 17)",
-        "note": "Authenticated ParentVUE explicitly displays Excused; previous Not Turned In or upcoming status is historical."
+        "state": "excused"
       },
-      "source_status": "Excused · verified ParentVUE Nov 17."
+      "action": "Check the school portal for details."
     },
     {
       "id": "eng-q2-individual-oral",
@@ -384,10 +281,8 @@
       "title": "Q2 Individual Oral Q&A",
       "type": "Assignment",
       "importance": "normal",
-      "action": "ParentVUE says Not Graded; verify whether submitted/status has posted. Not Graded does not mean missing.",
-      "detail": "ParentVUE Recent History shows due Nov 12 and Not Graded; no score, submission timestamp, teacher comment, or missing indicator was displayed.",
-      "source": "ParentVUE current Q2 gradebook",
-      "source_ref": "SCHOOL-046; ASG-061"
+      "source": "School gradebook",
+      "action": "See the school portal for instructions."
     },
     {
       "id": "wh-q2-formative1",
@@ -396,10 +291,8 @@
       "title": "Q2 Formative #1",
       "type": "Assessment",
       "importance": "normal",
-      "action": "Nov17 ParentVUE showed 0 NTI on its due date. Meaning of NTI is not defined; check status before treating as missing.",
-      "detail": "ParentVUE lists 10 points due Nov 17 with displayed status “0 NTI.” The date is future relative to the Nov 13 observation; no overdue inference. | ASG-104 Nov17 shows 10-point formative 0 NTI; not established overdue or missing.",
-      "source": "ParentVUE current Q2 gradebook",
-      "source_ref": "SCHOOL-046; ASG-063; ASG-104"
+      "source": "School gradebook",
+      "action": "See the school portal for instructions."
     },
     {
       "id": "hpe-nutrition-peardeck",
@@ -408,10 +301,8 @@
       "title": "Nutrition Peardeck",
       "type": "Assignment",
       "importance": "normal",
-      "action": "ParentVUE says Not Graded; verify submission/status if needed. Not Graded does not establish missing work.",
-      "detail": "ParentVUE Recent History shows due Nov 12 and Not Graded; no score, submission timestamp, or comment was displayed.",
-      "source": "ParentVUE current Q2 gradebook",
-      "source_ref": "SCHOOL-046; ASG-069"
+      "source": "School gradebook",
+      "action": "See the school portal for instructions."
     },
     {
       "id": "hpe-build-menu",
@@ -420,23 +311,12 @@
       "title": "Build a Menu Project",
       "type": "Assignment",
       "importance": "normal",
-      "action": "Schoology now lists Dec 1 at 11:59 p.m., but ParentVUE lists Nov 16. Confirm the applicable date and complete the project if still needed; submission status is unverified.",
-      "detail": "Nov 18 Schoology Build a Menu Project (Summative) (11/21–11/24), posted Nov 13, is due Dec 1 at 11:59 p.m.; Grade N/A, no comments, and no visible student submission row. ParentVUE Recent History shows Build a Menu Project due Nov 16, Not Graded. Dates conflict, and item identity across platforms is not confirmed. A blank submissions panel is not proof of missing work. (ASG-115; prior ASG-072)",
-      "source": "Authenticated Schoology assignment page and ParentVUE Recent History",
-      "source_ref": "SCHOOL-046; ASG-072; ASG-115",
-      "source_reported_due_dates": {
-        "schoology": "2026-12-01T23:59",
-        "parentvue": "2026-11-16",
-        "status": "Conflicting source dates; same-item identity unconfirmed"
-      },
+      "source": "School calendar and gradebook",
       "date_status": "Schoology due Dec 1, 11:59 p.m.; ParentVUE due Nov 16; verify the conflict.",
       "school_confirmation": {
-        "state": "status_unverified",
-        "label": "Schoology due Dec 1 · ParentVUE Nov 16 conflict; Grade N/A",
-        "as_of": "2026-11-18",
-        "source": "Schoology / ParentVUE Nov 18 authenticated",
-        "note": "Schoology has no visible submission or grade; ParentVUE has Not Graded. Submission is not established either way."
-      }
+        "state": "status_unverified"
+      },
+      "action": "See the school portal for instructions."
     },
     {
       "id": "eng-bookthief-flex-qa-2026-11-23",
@@ -445,26 +325,22 @@
       "title": "The Book Thief — One-on-One FLEX Q&A",
       "type": "Teacher-scheduled oral assessment",
       "importance": "high",
-      "action": "Prepare the passage and questions for the Nov 23 FLEX session; confirm specific passage and attendance arrangements.",
-      "detail": "The English teacher scheduled a one-on-one FLEX Q&A for Monday Nov 23. This is a new scheduled session; it is not automatically the same event as the older Nov 12 ParentVUE Q2 Individual Oral row. The passage/attendance are not yet confirmed.",
-      "source": "English teacher communication, Nov 13",
-      "source_ref": "JDI-027 / RP-005",
-      "source_status": "Teacher-scheduled Nov 23; passage and attendance unverified",
-      "date_status": "teacher_scheduled"
+      "source": "Earlier school or family reference",
+      "date_status": "teacher_scheduled",
+      "action": "See the school portal for instructions."
     },
     {
       "id": "history-dec8-essay-tentative",
-      "date": "2026-12-08",
+      "date": "2026-12-07",
       "course": "World History",
-      "title": "In-Class Essay — Tentative Dec 8 (Unconfirmed)",
-      "type": "Tentative assessment — parent report",
-      "importance": "normal",
-      "action": "Parent reports Dec 8 as a possible in-class essay date; confirm with Ms. Dougherty or the school calendar before relying on it.",
-      "detail": "Heather's November 14 report narrowed a prior Dec 7-or-8 estimate to Dec 8. This is a tentative parent report, not a teacher- or Schoology-verified deadline. Do not create a second Dec 7 event.",
-      "source": "Heather family report Nov 14; HIN-0002",
-      "source_ref": "ASG-096 / JDL-0015",
-      "source_status": "Parent-reported tentative date; school verification pending",
-      "date_status": "tentative_parent_report"
+      "title": "Imperialism Essay",
+      "type": "Assignment",
+      "importance": "high",
+      "source": "School calendar and gradebook",
+      "last_seen_in_digest": "2026-12-06",
+      "date_status": "confirmed_school_date",
+      "action": "Check the essay instructions and submit today if it is still outstanding.",
+      "detail": "The school calendar lists the essay on Dec. 7. Check the gradebook instructions before treating similarly named entries as separate work."
     },
     {
       "id": "alg-u3-linear-functions-practice-quiz",
@@ -473,17 +349,11 @@
       "title": "U3 Linear Functions Practice Quiz",
       "type": "Quiz",
       "importance": "normal",
-      "action": "Excused in ParentVUE; no catch-up work.",
-      "detail": "Nov16 practice quiz individually excused in ParentVUE; distinct from Nov18 Unit 3 Quiz.",
-      "source": "Authenticated ParentVUE assignment detail (Nov 17)",
-      "source_ref": "ASG-111",
+      "source": "School gradebook",
       "school_confirmation": {
-        "state": "excused",
-        "label": "Excused · ParentVUE Nov 17",
-        "source": "Authenticated ParentVUE assignment detail (Nov 17)",
-        "as_of": "2026-11-17",
-        "note": "Source-specific status; do not infer unrelated school submissions or due-date confirmation."
-      }
+        "state": "excused"
+      },
+      "action": "Check the school portal for details."
     },
     {
       "id": "hpe-digital-wellness-project",
@@ -492,18 +362,12 @@
       "title": "Digital Wellness Project",
       "type": "Assignment",
       "importance": "normal",
-      "action": "Submitted on time in Schoology; grade pending.",
-      "detail": "Schoology due Nov23 at 11:59 p.m., submitted on time, Grade N/A. ParentVUE shows Nov5 ungraded; due-date contradiction unresolved.",
-      "source": "Authenticated Schoology parent view / ParentVUE due-date comparison",
-      "source_ref": "ASG-101",
+      "source": "School calendar and gradebook",
+      "school_record_completed": true,
       "school_confirmation": {
-        "state": "submitted",
-        "label": "Submitted on time · Schoology Nov 17",
-        "source": "Authenticated Schoology parent view / ParentVUE due-date comparison",
-        "as_of": "2026-11-17",
-        "note": "Source-specific status; do not infer unrelated school submissions or due-date confirmation."
+        "state": "submitted"
       },
-      "school_record_completed": true
+      "action": "Check the school portal for details."
     },
     {
       "id": "hpe-dimensions-wellness",
@@ -512,18 +376,12 @@
       "title": "Dimensions of Wellness Character Analysis",
       "type": "Assignment",
       "importance": "normal",
-      "action": "Submitted on time in Schoology; grade pending.",
-      "detail": "Schoology due Nov25 11:59 p.m. and submitted on time, Grade N/A. ParentVUE shows Nov10 ungraded; conflicting due dates.",
-      "source": "Authenticated Schoology parent view / ParentVUE due-date comparison",
-      "source_ref": "ASG-102",
+      "source": "School calendar and gradebook",
+      "school_record_completed": true,
       "school_confirmation": {
-        "state": "submitted",
-        "label": "Submitted on time · Schoology Nov 17",
-        "source": "Authenticated Schoology parent view / ParentVUE due-date comparison",
-        "as_of": "2026-11-17",
-        "note": "Source-specific status; do not infer unrelated school submissions or due-date confirmation."
+        "state": "submitted"
       },
-      "school_record_completed": true
+      "action": "Check the school portal for details."
     },
     {
       "id": "hpe-wellness-self-assessment",
@@ -532,18 +390,12 @@
       "title": "What is Wellness? Self-Assessment",
       "type": "Assignment",
       "importance": "normal",
-      "action": "Submitted on time in Schoology; grade pending.",
-      "detail": "Schoology due Nov11 11:59 p.m., submitted on time, Grade N/A; corresponding ParentVUE item not identified.",
-      "source": "Authenticated Schoology parent view",
-      "source_ref": "ASG-103",
+      "source": "School calendar",
+      "school_record_completed": true,
       "school_confirmation": {
-        "state": "submitted",
-        "label": "Submitted on time · Schoology Nov 17",
-        "source": "Authenticated Schoology parent view",
-        "as_of": "2026-11-17",
-        "note": "Source-specific status; do not infer unrelated school submissions or due-date confirmation."
+        "state": "submitted"
       },
-      "school_record_completed": true
+      "action": "Check the school portal for details."
     },
     {
       "id": "mkt-business-organization-notes",
@@ -552,18 +404,12 @@
       "title": "Business Organization Notes",
       "type": "Graded coursework",
       "importance": "normal",
-      "action": "Graded by school; no new submission needed.",
-      "detail": "ParentVUE Q2 formative due Nov16, graded 10/10.",
-      "source": "Authenticated ParentVUE assignment detail (Nov 17)",
-      "source_ref": "ASG-107",
+      "source": "School gradebook",
+      "school_record_completed": true,
       "school_confirmation": {
-        "state": "graded",
-        "label": "Graded 10/10 · ParentVUE Nov17",
-        "source": "Authenticated ParentVUE assignment detail (Nov 17)",
-        "as_of": "2026-11-17",
-        "note": "Source-specific status; do not infer unrelated school submissions or due-date confirmation."
+        "state": "graded"
       },
-      "school_record_completed": true
+      "action": "Check the school portal for details."
     },
     {
       "id": "bio-cell-transport-checkin",
@@ -572,18 +418,12 @@
       "title": "Cell Transport Check-in",
       "type": "Graded coursework",
       "importance": "normal",
-      "action": "Graded by school; no new submission needed.",
-      "detail": "ParentVUE 6.5/13, 50% minimum awarded. Schoology overview 4 with no denominator; private detailed page unavailable, scores not equated.",
-      "source": "Authenticated ParentVUE; Schoology overview",
-      "source_ref": "ASG-113",
+      "source": "School calendar and gradebook",
+      "school_record_completed": true,
       "school_confirmation": {
-        "state": "graded",
-        "label": "Graded 6.5/13 (50%) · ParentVUE Nov17",
-        "source": "Authenticated ParentVUE; Schoology overview",
-        "as_of": "2026-11-17",
-        "note": "Source-specific status; do not infer unrelated school submissions or due-date confirmation."
+        "state": "graded"
       },
-      "school_record_completed": true
+      "action": "Check the school portal for details."
     },
     {
       "id": "bio-cell-energy-checkin",
@@ -592,17 +432,74 @@
       "title": "Cell Energy check-in",
       "type": "Assessment",
       "importance": "normal",
-      "action": "Check whether the 1-point Cell Energy check-in was completed; ParentVUE only lists it as upcoming, without a grade or submission status.",
-      "detail": "ParentVUE Grade Book > All Classes upcoming item due Nov 18, one point. Nov 18 11:35 p.m. EST observation did not show submission, score, time, or teacher feedback. Do not assume missing or submitted.",
-      "source": "Authenticated ParentVUE Grade Book > All Classes",
-      "source_ref": "ASG-116",
+      "source": "School gradebook",
       "school_confirmation": {
-        "state": "status_unverified",
-        "label": "Listed upcoming · ParentVUE Nov 18, no completion information",
-        "as_of": "2026-11-18",
-        "source": "ParentVUE Nov 18 authenticated",
-        "note": "One-point item; completion, grade and exact due time unavailable."
-      }
+        "state": "status_unverified"
+      },
+      "action": "See the school portal for instructions."
+    },
+    {
+      "id": "hpe-cancer-types-project-2026-12-07",
+      "date": "2026-12-07",
+      "course": "Health & PE 9",
+      "title": "Cancer Types Project",
+      "type": "Assignment",
+      "importance": "high",
+      "source": "School calendar",
+      "last_seen_in_digest": "2026-12-06",
+      "action": "Submit by 11:59 p.m. Eastern if not already turned in."
+    },
+    {
+      "id": "bio-protein-enzyme-check-in-2026-12-10",
+      "date": "2026-12-10",
+      "course": "Biology",
+      "title": "Protein/Enzyme Check-in",
+      "type": "Formative assessment",
+      "importance": "normal",
+      "source": "School calendar",
+      "last_seen_in_digest": "2026-12-06",
+      "action": "Prepare for Thursday’s check-in."
+    },
+    {
+      "id": "photo-unnoticed-first-roll-2026-12-11",
+      "date": "2026-12-11",
+      "course": "Photography",
+      "title": "“Unnoticed”: First Roll of Film",
+      "type": "Assignment",
+      "importance": "normal",
+      "source": "School calendar",
+      "last_seen_in_digest": "2026-12-06",
+      "action": "Submit by 11:59 p.m. Eastern."
+    },
+    {
+      "id": "history-pbl-submission-2-2026-12-16",
+      "date": "2026-12-16",
+      "course": "World History",
+      "title": "PBL Submission #2",
+      "type": "Assignment",
+      "importance": "normal",
+      "source": "School gradebook",
+      "action": "Check the assignment instructions and plan for Dec. 16."
+    },
+    {
+      "id": "bio-unit-6-test-2026-12-16",
+      "date": "2026-12-16",
+      "course": "Biology",
+      "title": "Unit 6 Test",
+      "type": "Summative assessment",
+      "importance": "normal",
+      "source": "School calendar",
+      "action": "Prepare for the Dec. 16 test."
+    },
+    {
+      "id": "hpe-volleyball-quiz-2026-12-18",
+      "date": "2026-12-18",
+      "course": "Health & PE 9",
+      "title": "Volleyball Quiz",
+      "type": "Assessment",
+      "importance": "normal",
+      "source": "School calendar and gradebook",
+      "action": "Complete by 11:59 p.m. Eastern."
     }
   ],
   "flagged": [
@@ -611,434 +508,244 @@
       "date": "2026-09-09",
       "course": "Marketing",
       "title": "Customer Persona Assignment Submission",
-      "review": "priority",
-      "next": "Teacher offered recovery; Nov17 ParentVUE similarly titled Customer Persona Mini Summative Project shows 0% Not Turned In. Exact match to Schoology assignment not confirmed.",
-      "syllabus_timing": {
-        "summary": "Two-week reference: Sep 23.",
-        "explanation": "Marketing syllabus: assignments submitted within 14 days of the listed Sep 9 date would reach a Sep 23 reference date, with a stated 10% late penalty. Confirm the actual due date, submission status and whether the teacher has directed any further action.",
-        "reference_date": "2026-09-23",
-        "color_basis": "dated"
-      },
       "last_seen_in_digest": "2026-11-09",
-      "display_status": "Teacher-confirmed zero as of Nov 13",
+      "review": "priority",
       "school_confirmation": {
-        "state": "not_submitted",
-        "label": "Not turned in • teacher-confirmed Nov 13",
-        "as_of": "2026-11-13",
-        "source": "Marketing teacher",
-        "note": "Source-specific status at the stated observation date; not a live gradebook or family completion. Nov17 ParentVUE similar-title Sep9 project 0% NTI; assignment identity match not verified."
+        "state": "not_submitted"
       },
-      "source_ref": "ASG-105"
+      "next": "Check the latest status or recovery instructions in the school portal."
     },
     {
       "id": "mkt-exit",
       "date": "2026-09-22",
       "course": "Marketing",
       "title": "Exit Ticket",
-      "review": "reconcile",
-      "next": "Teacher confirmed 9/10 graded; older Schoology overdue flag appears stale.",
-      "syllabus_timing": {
-        "summary": "Two-week reference: Oct 6.",
-        "explanation": "Marketing's two-week rule would put the reference date at Oct 6 for the Sep 22 listed date, with a stated 10% late penalty. This item was previously reported as graded; reconcile the Schoology flag before asking for work to be redone.",
-        "reference_date": "2026-10-06",
-        "color_basis": "dated"
-      },
       "last_seen_in_digest": "2026-11-09",
-      "display_status": "Graded 9/10 — older flag",
+      "review": "reconcile",
       "school_confirmation": {
-        "state": "graded",
-        "label": "Graded 9/10 • teacher-confirmed Nov 13",
-        "as_of": "2026-11-13",
-        "source": "Marketing teacher",
-        "note": "Source-specific status at the stated observation date; not a live gradebook or family completion."
-      }
+        "state": "graded"
+      },
+      "next": "Check the latest status or recovery instructions in the school portal."
     },
     {
       "id": "mkt-brand",
       "date": "2026-09-30",
       "course": "Marketing",
       "title": "Brand Assignment",
-      "review": "reconcile",
-      "next": "Previously reported as excused; check whether flag is stale.",
-      "syllabus_timing": {
-        "summary": "Two-week reference: Oct 14.",
-        "explanation": "Marketing's two-week rule would put the reference date at Oct 14 for the Sep 30 listed date, with a stated 10% late penalty. This item was previously reported as excused; verify SIS/teacher records rather than treating the flag as missing work.",
-        "reference_date": "2026-10-14",
-        "color_basis": "dated"
-      },
       "last_seen_in_digest": "2026-11-09",
+      "review": "reconcile",
       "school_confirmation": {
-        "state": "reported_excused",
-        "label": "Excusal reported • verify in gradebook",
-        "as_of": "2026-11-13",
-        "source": "Earlier family/school reconciliation",
-        "note": "Prior report only; do not present as independently verified school excusal."
-      }
+        "state": "reported_excused"
+      },
+      "next": "Check the latest status or recovery instructions in the school portal."
     },
     {
       "id": "mkt-fall",
       "date": "2026-10-08",
       "course": "Marketing",
       "title": "Fall Product Summative",
-      "review": "priority",
-      "next": "Teacher confirmed Not Turned In (zero) on Nov 13. An attempt can earn at least 50%; confirm current status and any new cutoff.",
-      "syllabus_timing": {
-        "summary": "Two-week reference: Oct 22; ask about reassessment.",
-        "explanation": "The Oct 8 listed date plus Marketing's 14-day late-work window gives an Oct 22 reference date and a stated 10% late penalty. Because this is labeled summative, separately ask whether later demonstrated mastery can replace an earlier major-assessment score or whether a teacher-scheduled retake with remediation applies. No option is guaranteed.",
-        "reference_date": "2026-10-22",
-        "color_basis": "dated"
-      },
       "last_seen_in_digest": "2026-11-09",
-      "display_status": "Teacher-confirmed zero as of Nov 13",
+      "review": "priority",
       "school_confirmation": {
-        "state": "not_submitted",
-        "label": "Not turned in • teacher-confirmed Nov 13",
-        "as_of": "2026-11-13",
-        "source": "Marketing teacher",
-        "note": "Source-specific status at the stated observation date; not a live gradebook or family completion."
-      }
+        "state": "not_submitted"
+      },
+      "next": "Check the latest status or recovery instructions in the school portal."
     },
     {
       "id": "mkt-promo",
       "date": "2026-10-29",
       "course": "Marketing",
       "title": "Promotional Mix Group Assignment",
+      "last_seen_in_digest": "2026-11-09",
       "review": "priority",
-      "next": "Check group submission, individual contribution, and next steps.",
-      "syllabus_timing": {
-        "summary": "Two-week reference: Nov 12; confirm group status.",
-        "explanation": "The Oct 29 listed date plus Marketing's 14-day late-work window gives a Nov 12 reference date, subject to its 10% late penalty and actual teacher deadlines. Group-project submissions and individual remediation may be treated separately; confirm what was submitted and any remaining teacher-directed steps.",
-        "reference_date": "2026-11-12",
-        "color_basis": "dated"
-      },
-      "last_seen_in_digest": "2026-11-09"
+      "next": "Check the latest status or recovery instructions in the school portal."
     },
     {
       "id": "algebra-u2-retake-nov19",
       "date": "2026-10-29",
       "course": "Algebra 1",
       "title": "Unit 2 Test",
+      "source": "School gradebook",
       "review": "reconcile",
-      "display_status": "Graded test — corrections plan",
-      "source": "ParentVUE gradebook; teacher/TalkingPoints recovery record",
-      "source_ref": "JDL-0001",
-      "source_status": "Graded 66/100 in ParentVUE on Nov 9; retake/correction completion unverified. Graded, not missing.",
-      "observed_on": "2026-11-09",
       "recovery_deadline": "2026-11-19",
-      "next": "Teacher says Unit 2 test corrections are useful, but the former Nov 19 cutoff is waived for Janie. A retake is not a current firm requirement.",
-      "detail": "Original test due Oct 29. Nov 19 is a separate recovery cutoff, not the original due date. The item-level status has not been rechecked since Nov 9. Teacher confirmed Nov 13 that Janie is not bound by the original Nov 19 date; this remains visible solely for historical comparison.",
       "recovery_deadline_status": "superseded_for_janie",
       "recovery_update_as_of": "2026-11-13",
-      "recovery_deadline_note": "Original November 19, 2026 cutoff retained as historical evidence. Teacher explicitly waived it for Janie on November 13; no new firm cutoff given.",
       "school_confirmation": {
-        "state": "graded",
-        "label": "Graded 66/100 • ParentVUE Nov 9",
-        "as_of": "2026-11-09",
-        "source": "ParentVUE",
-        "note": "Source-specific status at the stated observation date; not a live gradebook or family completion."
-      }
+        "state": "graded"
+      },
+      "next": "Check the latest status or recovery instructions in the school portal."
     },
     {
       "id": "algebra-u2-slope-corrections",
       "date": "2026-10-21",
       "course": "Algebra 1",
       "title": "Unit 2 Quiz — Slope",
+      "source": "School gradebook",
       "review": "reconcile",
-      "display_status": "Needs teacher reconciliation",
-      "source": "ParentVUE gradebook; teacher recovery note",
-      "source_ref": "JDL-0002",
-      "source_status": "Graded 50/100 in ParentVUE on Nov 9; an earlier teacher note listed Nov 19 for corrections, superseded by Nov 13 waiver. Graded, not missing; correction completion unverified.",
-      "observed_on": "2026-11-09",
       "recovery_deadline": "2026-11-19",
-      "next": "Teacher says only tests are required; old Nov 19 cutoff is waived for Janie. Homework and quiz excusals may be arranged but are not confirmed.",
-      "detail": "Original quiz due Oct 21. The Nov 19 date is a separate correction-credit cutoff. Exact correction procedure and current completion have not been rechecked. Teacher confirmed Nov 13 that Janie is not bound by the original Nov 19 date; this remains visible solely for historical comparison.",
       "recovery_deadline_status": "superseded_for_janie",
       "recovery_update_as_of": "2026-11-13",
-      "recovery_deadline_note": "Original November 19, 2026 cutoff retained as historical evidence. Teacher explicitly waived it for Janie on November 13; no new firm cutoff given.",
       "school_confirmation": {
-        "state": "graded",
-        "label": "Graded 50/100 • ParentVUE Nov 9",
-        "as_of": "2026-11-09",
-        "source": "ParentVUE",
-        "note": "Source-specific status at the stated observation date; not a live gradebook or family completion."
-      }
+        "state": "graded"
+      },
+      "next": "Check the latest status or recovery instructions in the school portal."
     },
     {
       "id": "algebra-parallel-perp-hw",
       "date": "2026-10-27",
       "course": "Algebra 1",
       "title": "U2 D6 HW — Parallel & Perpendicular Lines",
+      "source": "School gradebook",
+      "teacher_excused_reported_on": "2026-11-16",
       "review": "reconcile",
-      "display_status": "Needs teacher reconciliation",
-      "source": "ParentVUE gradebook; teacher recovery note",
-      "source_ref": "JDL-0003",
-      "source_status": "ParentVUE showed Not Turned In; 0/1 on Nov 9. Earlier teacher note listed Nov 19 for full credit; superseded by Nov 13 waiver; later status unverified. Nov 16 parent report: teacher excused previously missing Algebra homework/quizzes; exact ParentVUE item status still to verify.",
-      "observed_on": "2026-11-09",
       "recovery_deadline": "2026-11-19",
-      "next": "Teacher reportedly excused this previously missing item; no catch-up work requested. Await school verification.",
-      "detail": "Original due date Oct 27. The Nov 19 date is a separate full-credit late-work cutoff. The item-level status has not been rechecked since Nov 9. Teacher confirmed Nov 13 that Janie is not bound by the original Nov 19 date; this remains visible solely for historical comparison.",
       "recovery_deadline_status": "superseded_for_janie",
       "recovery_update_as_of": "2026-11-13",
-      "recovery_deadline_note": "Original November 19, 2026 cutoff retained as historical evidence. Teacher explicitly waived it for Janie on November 13; no new firm cutoff given.",
       "school_confirmation": {
-        "state": "reported_excused",
-        "label": "Excused by teacher — parent report Nov 16",
-        "as_of": "2026-11-16",
-        "source": "Parent report of Ms. Dineen telephone call",
-        "note": "Heather reports Ms. Dineen excused previously missing homework/quizzes on Nov 16. The original Not Turned In/0 observation was made earlier; exact item-level school excusal has not been independently verified."
+        "state": "reported_excused"
       },
-      "teacher_excused_reported_on": "2026-11-16",
-      "teacher_excusal_basis": "Parent report of teacher call (HIN-0003); awaiting item-by-item ParentVUE verification."
+      "next": "Check the latest status or recovery instructions in the school portal."
     },
     {
       "id": "algebra-u2-linear-functions-review",
       "date": "2026-10-27",
       "course": "Algebra 1",
       "title": "U2 Review — Linear Functions",
+      "source": "School gradebook",
+      "teacher_excused_reported_on": "2026-11-16",
       "review": "reconcile",
-      "display_status": "Needs teacher reconciliation",
-      "source": "ParentVUE gradebook; teacher recovery note",
-      "source_ref": "JDL-0004",
-      "source_status": "ParentVUE showed Not Turned In; 0/1 on Nov 9. Earlier teacher note listed Nov 19, superseded by Nov 13 waiver; later status unverified. Nov 16 parent report: teacher excused previously missing Algebra homework/quizzes; exact ParentVUE item status still to verify.",
-      "observed_on": "2026-11-09",
       "recovery_deadline": "2026-11-19",
-      "next": "Teacher reportedly excused this previously missing item; no catch-up work requested. Await school verification.",
-      "detail": "Original due date Oct 27. The Nov 19 date is a separate full-credit late-work cutoff. The item-level status has not been rechecked since Nov 9. Teacher confirmed Nov 13 that Janie is not bound by the original Nov 19 date; this remains visible solely for historical comparison.",
       "recovery_deadline_status": "superseded_for_janie",
       "recovery_update_as_of": "2026-11-13",
-      "recovery_deadline_note": "Original November 19, 2026 cutoff retained as historical evidence. Teacher explicitly waived it for Janie on November 13; no new firm cutoff given.",
       "school_confirmation": {
-        "state": "reported_excused",
-        "label": "Excused by teacher — parent report Nov 16",
-        "as_of": "2026-11-16",
-        "source": "Parent report of Ms. Dineen telephone call",
-        "note": "Heather reports Ms. Dineen excused previously missing homework/quizzes on Nov 16. The original Not Turned In/0 observation was made earlier; exact item-level school excusal has not been independently verified."
+        "state": "reported_excused"
       },
-      "teacher_excused_reported_on": "2026-11-16",
-      "teacher_excusal_basis": "Parent report of teacher call (HIN-0003); awaiting item-by-item ParentVUE verification."
+      "next": "Check the latest status or recovery instructions in the school portal."
     },
     {
       "id": "algebra-u2-d4-practice",
       "date": "2026-10-21",
       "course": "Algebra 1",
       "title": "U2 D4 Practice Quiz",
+      "source": "School gradebook",
+      "teacher_excused_reported_on": "2026-11-16",
       "review": "reconcile",
-      "display_status": "Needs teacher reconciliation",
-      "source": "ParentVUE gradebook; teacher recovery note",
-      "source_ref": "JDL-0005",
-      "source_status": "ParentVUE showed Not Turned In; 0/1 on Nov 9. Earlier teacher note listed Nov 19, superseded by Nov 13 waiver; later status unverified. Nov 16 parent report: teacher excused previously missing Algebra homework/quizzes; exact ParentVUE item status still to verify.",
-      "observed_on": "2026-11-09",
       "recovery_deadline": "2026-11-19",
-      "next": "Teacher reportedly excused this previously missing item; no catch-up work requested. Await school verification.",
-      "detail": "Original due date Oct 21. The Nov 19 date is a separate full-credit late-work cutoff. The item-level status has not been rechecked since Nov 9. Teacher confirmed Nov 13 that Janie is not bound by the original Nov 19 date; this remains visible solely for historical comparison.",
       "recovery_deadline_status": "superseded_for_janie",
       "recovery_update_as_of": "2026-11-13",
-      "recovery_deadline_note": "Original November 19, 2026 cutoff retained as historical evidence. Teacher explicitly waived it for Janie on November 13; no new firm cutoff given.",
       "school_confirmation": {
-        "state": "reported_excused",
-        "label": "Excused by teacher — parent report Nov 16",
-        "as_of": "2026-11-16",
-        "source": "Parent report of Ms. Dineen telephone call",
-        "note": "Heather reports Ms. Dineen excused previously missing homework/quizzes on Nov 16. The original Not Turned In/0 observation was made earlier; exact item-level school excusal has not been independently verified."
+        "state": "reported_excused"
       },
-      "teacher_excused_reported_on": "2026-11-16",
-      "teacher_excusal_basis": "Parent report of teacher call (HIN-0003); awaiting item-by-item ParentVUE verification."
+      "next": "Check the latest status or recovery instructions in the school portal."
     },
     {
       "id": "bio-safety",
       "date": "2026-08-28",
       "course": "Biology",
       "title": "FCPS Science Safety Agreement Form",
-      "review": "reconcile",
-      "next": "Teacher intends to correct the gradebook display; this is school follow-up, not an assignment Janie must redo.",
-      "syllabus_timing": {
-        "summary": "Administrative form: verify directly.",
-        "explanation": "The Aug 28 item is a science safety agreement form. Do not apply Biology's summative late-work or reassessment rule to an administrative form without teacher confirmation. Ask whether the form is already on file.",
-        "color_basis": "unverified"
-      },
       "last_seen_in_digest": "2026-11-09",
-      "display_status": "Teacher correction pending",
+      "review": "reconcile",
       "school_confirmation": {
-        "state": "teacher_correction_pending",
-        "label": "Teacher correction pending",
-        "as_of": "2026-11-13",
-        "source": "Biology teacher",
-        "note": "Teacher is correcting an administrative status; this is not evidence of student missing work."
-      }
+        "state": "teacher_correction_pending"
+      },
+      "next": "Check the latest status or recovery instructions in the school portal."
     },
     {
       "id": "bio-unit2",
       "date": "2026-09-25",
       "course": "Biology",
       "title": "Unit 2 Assessment — Water and Macromolecules",
-      "review": "reconcile",
-      "next": "Clarify whether Unit2 will be taken later or formally excused. Nov17 ParentVUE shows Not Turned In alongside 50%.",
-      "syllabus_timing": {
-        "summary": "Q1 retake reference: Oct 30; confirm test status.",
-        "explanation": "This Sep 25 entry is an assessment, not necessarily late written work. Biology's retake policy requires remediation and completion within the same quarter; the first quarter ended Oct 30. That does not establish the student's eligibility or whether a makeup or retake was arranged. Check the SIS assessment entry and teacher directions.",
-        "reference_date": "2026-10-30",
-        "color_basis": "dated"
-      },
       "last_seen_in_digest": "2026-11-09",
-      "display_status": "Flexible / verify",
+      "review": "reconcile",
       "school_confirmation": {
-        "state": "not_submitted",
-        "label": "ParentVUE Not Turned In; 50% recorded · Nov17",
-        "as_of": "2026-11-17",
-        "source": "Authenticated ParentVUE assignment detail (Nov 17)",
-        "note": "ParentVUE Unit2 Test shows Not Turned In and 9.5 points/50%; neither zero nor excused. Teacher's later-makeup/possible-excusal offer still requires confirmation."
+        "state": "not_submitted"
       },
-      "source_ref": "ASG-106"
+      "next": "Check the latest status or recovery instructions in the school portal."
     },
     {
       "id": "photo-zine",
       "date": "2026-09-03",
       "course": "Photography",
       "title": "ZINE UNIT — Submit on Paper",
-      "review": "reconcile",
-      "next": "Teacher requests waiting for planned digital/at-home alternatives before chasing old darkroom flags. Not yet excused.",
-      "syllabus_timing": {
-        "summary": "Q1 cutoff: Oct 30; paper status unknown.",
-        "explanation": "The Photography syllabus sets the first-quarter missing-work cutoff at Oct 30, with a 10% late penalty. This Sep 3 item specifically calls for paper submission, which may not clear a Schoology flag. If it was submitted as a summative project, later revisions may be possible; verify both facts with the teacher.",
-        "reference_date": "2026-10-30",
-        "color_basis": "dated"
-      },
       "last_seen_in_digest": "2026-11-09",
-      "display_status": "Teacher plan pending"
+      "review": "reconcile",
+      "next": "Check the latest status or recovery instructions in the school portal."
     },
     {
       "id": "photo-enlarger",
       "date": "2026-09-08",
       "course": "Photography",
       "title": "Learn the Enlarger",
-      "review": "reconcile",
-      "next": "Teacher requests waiting for planned digital/at-home alternatives before chasing old darkroom flags. Not yet excused.",
-      "syllabus_timing": {
-        "summary": "Q1 cutoff: Oct 30; check work type.",
-        "explanation": "The Photography syllabus uses an Oct 30 first-quarter missing-work cutoff and a 10% late penalty. However, studio practice cannot generally be made up, while previously submitted summative projects may be revised. Determine what this Sep 8 activity involved and whether it was completed in class before applying either rule.",
-        "reference_date": "2026-10-30",
-        "color_basis": "dated"
-      },
       "last_seen_in_digest": "2026-11-09",
-      "display_status": "Teacher plan pending"
+      "review": "reconcile",
+      "next": "Check the latest status or recovery instructions in the school portal."
     },
     {
       "id": "photo-portfolio",
       "date": "2026-10-09",
       "course": "Photography",
       "title": "Process Portfolio — Ongoing All Year",
-      "review": "reconcile",
-      "next": "Teacher requests waiting for planned digital/at-home alternatives before chasing old darkroom flags. Not yet excused.",
-      "syllabus_timing": {
-        "summary": "Ongoing portfolio: Oct 9 is not a confirmed cutoff.",
-        "explanation": "Although Photography's general first-quarter missing-work cutoff was Oct 30, this Oct 9 flag is explicitly for a process portfolio continuing all year. Previously submitted summative work may be revised. Confirm the particular checkpoint, physical/digital submission status and whether any Q1 formative item was separately closed.",
-        "color_basis": "unverified"
-      },
       "last_seen_in_digest": "2026-11-09",
-      "display_status": "Teacher plan pending"
+      "review": "reconcile",
+      "next": "Check the latest status or recovery instructions in the school portal."
     },
     {
       "id": "history-person",
       "date": "2026-10-21",
       "course": "World History",
       "title": "Person of the Century",
-      "review": "reconcile",
-      "next": "Parent reports winter-break recovery is permitted; actual deadline and Person of the Year/Century identity need school confirmation. After submitting late work, notify Ms. Dougherty by email.",
-      "syllabus_timing": {
-        "summary": "Two-week reference: Nov 4.",
-        "explanation": "World History's written 14-day late-work period applies to formative and summative submissions, with a stated 10% penalty. The Oct 21 listed date gives a Nov 4 reference date. Confirm whether the item was already submitted and whether the actual class deadline or any exceptions differ.",
-        "reference_date": "2026-11-04",
-        "color_basis": "dated"
-      },
       "last_seen_in_digest": "2026-11-09",
-      "display_status": "Winter-break opportunity parent-reported; exact cutoff unknown",
-      "status_note": "Specific family-reported teacher flexibility may supersede generic syllabus timing; retain historical Oct 21 due date without inventing a winter-break cutoff."
+      "review": "reconcile",
+      "next": "Check the latest status or recovery instructions in the school portal."
     },
     {
       "id": "eng-bookthief",
       "date": "2026-11-05",
       "course": "English Honors",
       "title": "The Book Thief Pre-Reading WebQuest",
-      "review": "priority",
-      "next": "Family marked complete Nov14; Schoology now confirms 100/100. No further WebQuest submission indicated.",
-      "syllabus_timing": {
-        "summary": "If summative: Nov 19; category not verified.",
-        "explanation": "English Honors accepts summative work within two weeks of the listed Nov 5 date, giving a Nov 19 reference date with a 10% late penalty. Its syllabus instead states that late formative work receives zero. This WebQuest's category and actual submission status have not been verified; do not apply the summative window automatically.",
-        "reference_date": "2026-11-19",
-        "color_basis": "conditional"
-      },
       "last_seen_in_digest": "2026-11-09",
-      "display_status": "Family marked complete Nov14; Schoology graded 100/100 Nov17.",
-      "school_confirmation": {
-        "state": "graded",
-        "label": "Schoology graded 100/100 · Nov 17",
-        "as_of": "2026-11-17",
-        "source": "Authenticated Schoology parent view",
-        "note": "Exact Schoology WebQuest graded 100/100 and no longer flagged overdue. ParentVUE has similar Websearch A Late, but cross-title match unverified."
-      },
       "family_completed_on": "2026-11-14",
-      "family_completion_basis": "Family-marked complete in Nov 14 School Board Share Progress report forwarded by Kyle; SCHOOL-055 / ASG-095 / JCE-0175. Schoology submission, teacher receipt and grading not verified.",
-      "source_ref": "ASG-097",
-      "school_result_recorded": true
+      "review": "priority",
+      "school_confirmation": {
+        "state": "graded"
+      },
+      "next": "Check the latest status or recovery instructions in the school portal."
     },
     {
       "id": "mkt-promotion-submission",
       "date": "2026-11-12",
       "course": "Marketing",
       "title": "Promotion Assignment Submission",
+      "source": "School calendar",
       "review": "priority",
-      "next": "Check teacher instructions. Schoology overdue flag persists, but submission remains uncertain.",
-      "source": "Schoology daily digest and two individual notices",
-      "source_ref": "SCHOOL-045; ASG-055; JDL-0006; ASG-048; ASG-053; ASG-054; ASG-098",
-      "schoology_assignment_id": "8648848203",
-      "status_note": "Schoology assignment page confirms due Nov 12 at 1:20 p.m., posted Nov 12 at 9:46 a.m., Grade N/A, no comments; parent-facing Submissions panel rendered blank. This resolves the email due-time conflict (11:15 vs 1:20) in favor of 1:20, but does not establish whether a submission exists. One assignment, ID 8648848203. Source: SCHOOL-045; ASG-055.",
-      "syllabus_timing": {
-        "summary": "Due time disputed; confirm status and options directly.",
-        "explanation": "Two Schoology messages for assignment 8648848203 report conflicting Nov 12 due times (11:15 AM and 1:20 PM). The daily digest uses 1:20 PM. Marketing's syllabus discusses late-work options, but actual eligibility and teacher directions must be verified; the automated overdue notices alone do not establish that work remains unsubmitted.",
-        "color_basis": "unverified"
-      },
       "school_confirmation": {
-        "state": "overdue_flag",
-        "label": "Schoology overdue flag; Grade N/A · Nov17",
-        "as_of": "2026-11-17",
-        "source": "Authenticated Schoology parent view",
-        "note": "Five days flagged overdue Nov17, Grade N/A, no comments or visible submission row; blank panel does not establish missing work."
-      }
+        "state": "overdue_flag"
+      },
+      "next": "Check the latest status or recovery instructions in the school portal."
     },
     {
       "id": "photo-pinhole-research",
-      "title": "Pinhole Research — Slide Work",
-      "course": "Photography",
       "date": "2026-11-12",
+      "course": "Photography",
+      "title": "Pinhole Research — Slide Work",
+      "source": "School calendar",
       "review": "reconcile",
-      "next": "Check slide progress; if caught up, select four pinhole pictures and write briefly about them as directed.",
       "school_confirmation": {
-        "state": "overdue_flag",
-        "label": "Schoology overdue flag; Grade N/A · Nov17",
-        "as_of": "2026-11-17",
-        "source": "Authenticated Schoology parent view",
-        "note": "Five-day overdue flag Nov17; Grade N/A and blank submissions pane, so actual submission uncertain."
+        "state": "overdue_flag"
       },
-      "source": "Authenticated Schoology parent view",
-      "source_ref": "ASG-099"
+      "next": "Check the latest status or recovery instructions in the school portal."
     },
     {
       "id": "mkt-business-org-structures-roleplay",
       "date": "2026-11-17",
       "course": "Marketing",
       "title": "Business Organization Structures Roleplay",
+      "source": "School gradebook",
       "review": "reconcile",
-      "next": "ParentVUE shows Not Graded. This alone does not mean the work is missing or needs to be redone; status should be verified if necessary.",
-      "detail": "Nov 18 authenticated ParentVUE Q2 Recent History reports Nov 17 Business Organization Structures Roleplay as Not Graded. No submitted/missing designation or feedback was captured. A current ungraded item is not automatically an unfinished assignment.",
-      "source": "Authenticated ParentVUE Q2 Recent History",
-      "source_ref": "ASG-117",
       "school_confirmation": {
-        "state": "not_graded",
-        "label": "Not Graded · ParentVUE Nov 18; submission unknown",
-        "as_of": "2026-11-18",
-        "source": "ParentVUE recent history Nov 18 authenticated",
-        "note": "The record does not establish whether submitted or missing; student action unverified."
-      }
+        "state": "not_graded"
+      },
+      "next": "Check the latest status or recovery instructions in the school portal."
     }
   ],
   "classes": [
@@ -1047,8 +754,6 @@
       "name": "Algebra 1",
       "period": 1,
       "teacher": "Rachel Dineen",
-      "verification": "Identified in student-specific FCPS progress correspondence; verify current section assignment in SIS.",
-      "teacher_email": "redineen@fcps.edu",
       "grading_policy": {
         "weights": "Tests 70%; quizzes 20%; homework and classwork 10%.",
         "reassessment": "One summative retake after required remediation and homework; replacement capped at 90%, higher attempt kept. Flex retakes generally occur around two weeks after the assessment.",
@@ -1060,8 +765,6 @@
       "name": "English 9 Honors",
       "period": 2,
       "teacher": "Patrick Mohan",
-      "verification": "Student-specific Schoology summary identifies 'Mohan, P' for period 2; 2026–27 departmental syllabus identifies Patrick Mohan and school email. Reconfirm in SIS.",
-      "teacher_email": "pjmohan@fcps.edu",
       "grading_policy": {
         "weights": "Rolling gradebook; no separate category percentages specified in the reviewed syllabus.",
         "reassessment": "One summative reassessment, capped at 90%, with the higher attempt retained. Remediation within two weeks of receiving the graded assessment; follow the teacher's posted schedule.",
@@ -1073,8 +776,6 @@
       "name": "World History/Geography 2",
       "period": 3,
       "teacher": "Sandra Dougherty",
-      "verification": "Student-specific Schoology World History/Geography 2 Period 3 course page (Nov 8, 2026) identifies Sandra Dougherty as the teacher. The 2026–27 department syllabus lists Sandi Dougherty with school email sldougherty@fcps.edu; same teacher name/alias is inferred from the matching surname, initial, and confirmed section. Email remains syllabus-sourced.",
-      "teacher_email": "sldougherty@fcps.edu",
       "grading_policy": {
         "weights": "Rolling gradebook; category percentages not specified in the reviewed syllabus.",
         "reassessment": "Multiple summative reassessment opportunities with remediation; reassessment scores capped at 90%, higher attempt retained.",
@@ -1085,16 +786,13 @@
       "id": "advisory",
       "name": "Advisory 9",
       "period": 4,
-      "teacher": "J. Vargo",
-      "verification": "Listed as 'Advisory 9: Vargo, J (04)' in the Genevieve section of the Nov 9, 2026 Schoology daily summary. The teacher's full name and email and any advisory-specific grading policy are not independently verified."
+      "teacher": "J. Vargo"
     },
     {
       "id": "marketing",
       "name": "Marketing 1",
       "period": 5,
       "teacher": "Gene Robinson",
-      "verification": "Identified in student-specific FCPS progress correspondence and the 2026–27 course syllabus; verify current section assignment in SIS.",
-      "teacher_email": "Gsrobinson@fcps.edu",
       "grading_policy": {
         "weights": "Rolling gradebook; later demonstrated mastery may replace an earlier major-assessment score, including across quarters.",
         "reassessment": "One summative reassessment, capped at 90%, higher attempt kept. Teacher sets remediation deadline; group-project remediation may be individual.",
@@ -1106,8 +804,6 @@
       "name": "Biology 1",
       "period": 6,
       "teacher": "Amy Camire",
-      "verification": "Student-specific Schoology summary identifies 'Camire, A' for period 6; 2026–27 departmental syllabus identifies Amy Camire and school email. Reconfirm in SIS.",
-      "teacher_email": "ajcamire@fcps.edu",
       "grading_policy": {
         "weights": "Rolling gradebook; category percentages not specified in the reviewed syllabus.",
         "reassessment": "One summative reassessment, capped at 90%, higher attempt kept; remediation paper required and retake must be completed before the close of the same quarter.",
@@ -1119,8 +815,6 @@
       "name": "Photography 1",
       "period": 7,
       "teacher": "Amanda Kahnell",
-      "verification": "Student-specific Schoology summary identifies 'Kahnell, A' for period 7; 2026–27 departmental syllabus identifies Amanda Kahnell and school email. Reconfirm in SIS.",
-      "teacher_email": "ARKahnell@fcps.edu",
       "grading_policy": {
         "weights": "Formative studio/artmaking 30%; summative portfolio and projects 70%.",
         "reassessment": "Previously submitted summative projects can be revised and resubmitted during the year. Studio participation cannot be made up; clarify any generic retake language with the teacher.",
@@ -1132,8 +826,6 @@
       "name": "Health & PE 9",
       "period": 8,
       "teacher": "Dave Rozmiarek",
-      "verification": "Student-specific Schoology summary identifies 'Rozmiarek, D' for period 8; 2026–27 departmental syllabus identifies Dave Rozmiarek and school email. Reconfirm in SIS.",
-      "teacher_email": "dwrozmiarek@fcps.edu",
       "grading_policy": {
         "weights": "Rolling gradebook; weekly PE work includes movement, safety/rules, and social interaction.",
         "reassessment": "One summative reassessment, capped at 90%, higher attempt retained.",
@@ -1141,239 +833,30 @@
       }
     }
   ],
-  "schedule_note": "Periods 1–8 are supported by the student-specific Nov 9 Schoology course summary and earlier FCPS records. Period 4 is Advisory 9 (Vargo, J); the teacher's full name, email, and advisory-specific policies have not been verified. Confirm current period assignments in SIS as needed.",
-  "teacher_source": {
-    "schoology_digest": "Gmail message 1a1c2602d36132c1, received 2026-11-09 (daily summary for 11/08–11/09); Genevieve section only, not Evangeline.",
-    "algebra_progress": "Gmail message 1a15edc4b3126cc9, 2026-10-21",
-    "marketing_progress": "Gmail message 1a0f7f53d8943dfd, 2026-10-01",
-    "schoology_digest_previous": "Gmail message 1a1bd36603df3555, 2026-11-08; carefully selected Genevieve section, not Evangeline."
-  },
-  "class_policy_source": "2026–27 George C. Marshall High School course syllabi reviewed Nov 8, 2026. Course-wide summaries, not individualized eligibility decisions.",
-  "rolling_gradebook_note": "All seven syllabi describe rolling grades. Quarter marks are progress snapshots; the final course grade is not described as an average of quarterly grades. SIS/ParentVUE is the gradebook of record.",
-  "syllabus_timing_notice": "Date comparisons use the Nov 9, 2026 Schoology daily summary, the previously reviewed Nov 8 calendar snapshot, and the 2026–27 course syllabi. A Schoology flag or listed date does not prove that work is missing, a due date is final, or any specific credit option applies. Check SIS/ParentVUE and the teacher's current instructions.",
-  "syllabus_timing_reviewed": "2026-11-08",
-  "source_range_note": "ParentVUE: Q2 summary grades and course detail/recent history/upcoming items; selected assignment rows Nov 5–17. Schoology: parent Home recent activity/upcoming events Nov 13; prior Nov 12 assignment details. Course-wide instructions, teacher announcements, complete submission records, and all Schoology course assignment pages were not captured. | Nov 18: selected ParentVUE Q2 summary, recent/upcoming assignment rows and Schoology HPE Build a Menu detail; not a course-by-course all-items rescan.",
-  "submission_notifications": [
-    {
-      "course": "Health & PE 9",
-      "title": "Digital Wellness Project",
-      "date": "2026-11-09",
-      "reported_time_local": "14:26",
-      "evidence_ref": "ASG-049; EMAIL-023",
-      "status": "Schoology reported submitted; grading not confirmed"
-    },
-    {
-      "course": "Health & PE 9",
-      "title": "What is Wellness? Self-Assessment",
-      "date": "2026-11-11",
-      "reported_time_local": "13:42",
-      "evidence_ref": "ASG-051; EMAIL-026",
-      "status": "Schoology reported submitted; grading not confirmed"
-    },
-    {
-      "course": "Health & PE 9",
-      "title": "Dimensions of Wellness Character Analysis",
-      "date": "2026-11-11",
-      "reported_time_local": "13:58",
-      "evidence_ref": "ASG-050; EMAIL-026",
-      "status": "Schoology reported submitted; grading not confirmed"
-    }
-  ],
-  "submission_summary": "Three Health & PE submission notifications were reported Nov 9 and Nov 11; these are not teacher-verified grades or family completion marks.",
-  "reconciliation_note": "Nov 12 Schoology digest listed 13 Janie overdue flags. All 12 previously tracked flags were retained; one Marketing Promotion Assignment Submission was added (two notifications for the same Schoology ID, disputed due time). The older Positive Posts calendar-only entry remains pending confirmation. Biology Unit 4 Test was family-reported completed Nov 9, independently corroborated as scored in Nov 9 Schoology digest; the public board intentionally does not publish the score.",
-  "schoology_last_digest_id": "1a1d1d1f969f07f6",
-  "grade_snapshot": {
-    "as_of": "2026-11-18",
-    "grading_period": "2026–27 Second Quarter",
-    "source": "FCPS ParentVUE authenticated Q2 summary · observed Nov 18, 2026 at 11:35 p.m. EST",
-    "source_scope": "Seven Genevieve-specific Q2 working course grades and no-grade Advisory as of Nov 18. Schoology and assignment details inspected only in limited relevant views; partial snapshot.",
-    "status": "Q2 working grades — not finalized",
-    "note": "Nov 18 ParentVUE summary shows Health & PE 90.6% A−, up from 90.2% on Nov 17. All six other graded-course summary values and missing counts are unchanged. Health & PE detailed gradebook was not reopened; summary/detail rounding differences remain possible. Q1 finalized grades retained unchanged.",
-    "marks": [
-      {
-        "period": 1,
-        "course": "Algebra 1",
-        "score_pct": 62.1,
-        "letter": "D",
-        "missing_count": 0,
-        "q1_final": "F"
-      },
-      {
-        "period": 2,
-        "course": "English 9 Honors",
-        "score_pct": 74.5,
-        "letter": "C",
-        "missing_count": 0,
-        "q1_final": "C"
-      },
-      {
-        "period": 3,
-        "course": "World History/Geography 2",
-        "score_pct": 44.6,
-        "letter": "F",
-        "missing_count": 1,
-        "q1_final": "F"
-      },
-      {
-        "period": 5,
-        "course": "Marketing 1",
-        "score_pct": 29.5,
-        "letter": "F",
-        "missing_count": 1,
-        "q1_final": "F"
-      },
-      {
-        "period": 6,
-        "course": "Biology 1",
-        "score_pct": 79.2,
-        "letter": "C+",
-        "missing_count": 1,
-        "q1_final": "C"
-      },
-      {
-        "period": 7,
-        "course": "Photography 1",
-        "score_pct": 93.6,
-        "letter": "A",
-        "missing_count": 0,
-        "q1_final": "F"
-      },
-      {
-        "period": 8,
-        "course": "Health & PE 9",
-        "score_pct": 90.6,
-        "letter": "A−",
-        "missing_count": 0,
-        "q1_final": "A−"
-      }
-    ],
-    "finalized_first_quarter": {
-      "as_of": "2026-11-12",
-      "source": "ParentVUE First Quarter Report Card",
-      "status": "Official finalized report-card marks",
-      "marks": [
-        {
-          "course": "Algebra 1",
-          "letter": "F"
-        },
-        {
-          "course": "English 9 Honors",
-          "letter": "C"
-        },
-        {
-          "course": "World History/Geography 2",
-          "letter": "F"
-        },
-        {
-          "course": "Marketing 1",
-          "letter": "F"
-        },
-        {
-          "course": "Biology 1",
-          "letter": "C"
-        },
-        {
-          "course": "Photography 1",
-          "letter": "F"
-        },
-        {
-          "course": "Health & PE 9",
-          "letter": "A−"
-        }
-      ]
-    },
-    "historical_snapshot": {
-      "as_of": "2026-10-25",
-      "grading_period": "2026–27 First Quarter",
-      "source": "FCPS ParentVUE grade summary email",
-      "source_scope": "Genevieve-specific grades from October 25, 2026; matched against existing Janie Q1 grade progression CSV",
-      "status": "Historical Q1 snapshot — not a live gradebook or confirmed final Q1 marks",
-      "note": "The Oct 25 email predates the Oct 30 end of Q1. No newer Genevieve-specific ParentVUE course-grade summary was found in the connected mailbox through November 12. These values must not be treated as current Q2 grades or final transcript results.",
-      "marks": [
-        {
-          "period": 1,
-          "course": "Algebra 1",
-          "score_pct": 45.8,
-          "letter": "F"
-        },
-        {
-          "period": 2,
-          "course": "English 9 Honors",
-          "score_pct": 71.2,
-          "letter": "C−"
-        },
-        {
-          "period": 3,
-          "course": "World History/Geography 2",
-          "score_pct": 71.1,
-          "letter": "C−"
-        },
-        {
-          "period": 5,
-          "course": "Marketing 1",
-          "score_pct": 24.5,
-          "letter": "F"
-        },
-        {
-          "period": 6,
-          "course": "Biology 1",
-          "score_pct": 74.9,
-          "letter": "C"
-        },
-        {
-          "period": 7,
-          "course": "Photography 1",
-          "score_pct": 100,
-          "letter": "A"
-        },
-        {
-          "period": 8,
-          "course": "Health & PE 9",
-          "score_pct": 84.5,
-          "letter": "B"
-        }
-      ]
-    }
-  },
   "recovery_priorities": {
-    "reviewed_on": "2026-11-13",
-    "owner": "Kyle's Operation Shay (editorial reconciliation)",
-    "scope_note": "Curated family academic-action view as of Nov 13. Priority states are source-dated, not synchronized with FCPS. No private teacher-email or Drive links appear in this public file.",
+    "reviewed_on": "2026-12-07",
     "items": [
       {
         "id": "RP-001",
         "course": "English Honors",
         "group": "Immediate",
-        "title": "The Book Thief WebQuest — graded 100/100",
-        "short": "Family marked complete Nov 14; Schoology confirmed 100/100 Nov 17.",
         "date_label": "Nov 14 teacher grading offer — historical; exact cutoff time not supplied",
         "date": "2026-11-14",
         "date_kind": "historical teacher credit opportunity",
-        "status": "Resolved — graded 100/100",
-        "reason": "The teacher offered a short window to earn a grade on outstanding work.",
-        "teacher_guidance": "Mr. Mohan said on Nov 13 that it had not been submitted and that he would grade it if received by Saturday night, before Sunday grading.",
-        "next_step": "No further WebQuest recovery work indicated by current school grade.",
-        "uncertainty": "Schoology grades the exact WebQuest 100/100. Similar ParentVUE Websearch A Late may be same work; title identity not independently matched.",
         "related_assignment_ids": [
           "eng-bookthief"
         ],
         "source_as_of": "2026-11-17",
-        "evidence": "ASG-097 Nov17 Schoology; ASG-095 family report; Nov13 teacher message"
+        "title": "The Book Thief WebQuest",
+        "short": "No further submission indicated."
       },
       {
         "id": "RP-002",
         "course": "Marketing",
         "group": "High-impact",
-        "title": "Recover Marketing summative credit",
-        "short": "Four recovery opportunities: Customer Persona, Fall Product, Promotional Mix, and CTE Promotion (confirm exact identity).",
         "date_label": "Date pending — no new teacher cutoff provided",
         "date": null,
         "date_kind": "unspecified recovery window",
-        "status": "Needs action — four opportunities; identity/timing to verify",
-        "reason": "The two zero-credit summatives together accounted for 70% of the first-quarter grade.",
-        "teacher_guidance": "Mrs. Robinson reported Customer Persona and Fall Product as zeros on Nov 13; together they represented 70% of Q1 weighting. An attempt at these could earn at least partial credit, not a guaranteed 90%. Promotional Mix and CTE Promotion have separately described options: an attempt may earn at least 50%, with stronger work possibly earning up to 90%. No new deadline was provided.",
-        "next_step": "Prioritize an achievable attempt at Customer Persona and Fall Product, then review Promotional Mix and CTE Promotion teacher options. Confirm CTE Promotion's exact school assignment identity and any grading eligibility.",
-        "uncertainty": "CTE Promotion is a parent/teacher-described opportunity; the existing Schoology Promotion Assignment Submission is a plausible match, not independently confirmed identical. No firm late-work cutoff or revised Q1 grade is guaranteed; older graded/excused Marketing items are not new recovery tasks.",
         "related_assignment_ids": [
           "mkt-persona",
           "mkt-fall",
@@ -1381,113 +864,78 @@
           "mkt-promotion-submission"
         ],
         "source_as_of": "2026-11-13",
-        "evidence": "Marketing teacher email"
+        "title": "Marketing recovery options",
+        "short": "Start with Customer Persona or Fall Product. Confirm any current recovery window with the teacher."
       },
       {
         "id": "RP-003",
         "course": "Algebra 1",
         "group": "High-impact",
-        "title": "Retake Unit 1 test first, then Unit 2",
-        "short": "Algebra 62.1% (D), zero missing in ParentVUE. Unit 1 retake first, then Unit 2; keep up with current work.",
         "date_label": "Flexible — retakes when ready; former Nov 19 cutoff waived",
         "date": null,
         "date_kind": "teacher-approved flexibility",
-        "status": "Needs action — Unit 1 test first",
-        "reason": "The teacher identified tests, rather than all past homework and quizzes, as the necessary missing work.",
-        "teacher_guidance": "Nov16 teacher call as reported by Heather: missing homework/quizzes excused and Unit 1 test retake first. Nov17 ParentVUE confirms 62.1% D, zero missing and five specific Unit 3 items excused.",
-        "next_step": "Use unit reviews, optional DeltaMath reviews and Mr. Fisher's videos. Arrange Unit 1 test retake first, then Unit 2 when ready; Nov18 Unit 3 Quiz remains scheduled.",
-        "uncertainty": "Five Unit 3 items independently show Excused; three older Unit 2 homework/quiz records remain teacher-reported excused without item-level ParentVUE confirmation. Nov18 Unit 3 Quiz is a different assessment. No new fixed retake deadline.",
         "related_assignment_ids": [],
         "source_as_of": "2026-11-17",
-        "evidence": "PVS-20261117-Q2-ALG and ASG-108–112; HIN-0003 Nov16 parent report",
-        "historical_reference": "Existing algebra-u2-retake-nov19 gradebook entry is a historical/graded Unit 2 assessment, not proof that all Unit 1/2 correction work is complete. Its former Nov 19 cutoff was waived for Janie."
+        "title": "Algebra: prepare for the Unit 3 Test",
+        "short": "Use the Unit 3 review and practice key. Confirm timing for any remaining makeup tests."
       },
       {
         "id": "RP-004",
         "course": "World History",
         "group": "Upcoming",
-        "title": "Study for the Unit 3 Test",
-        "short": "Use the Unit 3 study guide for Nov 20. Winter-break History project and a tentative Dec 8 essay also need planning.",
-        "date_label": "Fri, Nov 20 — scheduled Unit 3 Test",
-        "date": "2026-11-20",
+        "date_label": "Dec. 7 essay",
+        "date": "2026-12-07",
         "date_kind": "scheduled school assessment",
-        "status": "Needs action",
-        "reason": "A scheduled assessment is a more immediate priority than older, recoverable work.",
-        "teacher_guidance": "The Nov 20 Unit 3 Test is on the student Schoology digest. Heather reported that the Person of the Year project may be completed over winter break and that an in-class essay is expected Dec 8; neither date nor the project title match has been independently confirmed by the school.",
-        "next_step": "Study for the Nov 20 test. Confirm whether Person of the Year and Person of the Century are the same project and obtain the winter-break cutoff. Confirm the parent-reported Dec 8 in-class essay date. After late submission, Janie must notify Ms. Dougherty by email for grading.",
-        "uncertainty": "Winter-break project cutoff not verified; Person of the Year versus Person of the Century identity uncertain. In-class essay Dec 8 is parent-reported and tentative, updating earlier Dec 7-or-8 uncertainty; teacher/calendar confirmation remains outstanding.",
         "related_assignment_ids": [
           "history-unit3-test",
           "history-person",
           "history-dec8-essay-tentative"
         ],
-        "source_as_of": "2026-11-13",
-        "evidence": "Parent-reported teacher guidance and Schoology test date"
+        "source_as_of": "2026-12-07",
+        "title": "World History: essay and winter-break planning",
+        "short": "Use the Dec. 7 essay card in This Week. Check the winter-break project deadline separately."
       },
       {
         "id": "RP-005",
         "course": "English Honors",
         "group": "Upcoming",
-        "title": "Prepare for The Book Thief oral Q&A",
-        "short": "Prepare for the one-on-one FLEX Book Thief Q&A scheduled Nov 23.",
         "date_label": "Mon, Nov 23 — teacher-scheduled FLEX Q&A",
         "date": "2026-11-23",
         "date_kind": "teacher-scheduled assessment",
-        "status": "Needs action",
-        "reason": "The oral Q&A counts toward the second-quarter oral summative.",
-        "teacher_guidance": "Mr. Mohan scheduled a one-on-one question-and-answer session during FLEX on November 23.",
-        "next_step": "Confirm the passage, prepare a few manageable notes and questions, and coordinate a change only if needed.",
-        "uncertainty": "Teacher scheduled Nov 23 FLEX Q&A; passage/attendance not verified. The older Nov 12 ParentVUE Q2 oral row remains a separate observation until identities are confirmed.",
         "related_assignment_ids": [
           "eng-bookthief-flex-qa-2026-11-23"
         ],
         "source_as_of": "2026-11-13",
-        "evidence": "English teacher email"
+        "title": "The Book Thief oral Q&A",
+        "short": "Check the current arrangement with the teacher before treating the older FLEX date as active."
       },
       {
         "id": "RP-006",
         "course": "Photography",
         "group": "Flexible",
-        "title": "Wait for the at-home Photography plan",
-        "short": "Await teacher-issued at-home Photography alternatives; no new student task is confirmed.",
         "date_label": "Nov 16–17 — expected teacher follow-up, not a deadline",
         "date": null,
         "date_kind": "tentative teacher follow-up",
-        "status": "Waiting for teacher",
-        "reason": "An individualized digital-project plan may be a more productive use of effort than clearing old darkroom flags.",
-        "teacher_guidance": "Ms. Kahnell plans to consider digital prompts and independent home projects, subject to school coordination. Later darkroom catch-up remains an option.",
-        "next_step": "Heather can share creative interests and watch for teacher-issued prompts.",
-        "uncertainty": "Teacher's anticipated Nov 16–17 reply is not a student submission deadline. No digital alternate plan was verified issued or approved; old darkroom flags are not automatically urgent or excused.",
         "related_assignment_ids": [],
         "source_as_of": "2026-11-13",
-        "evidence": "Photography teacher email"
+        "title": "Photography: confirm alternate work",
+        "short": "Ask about the digital alternatives before restarting older work."
       },
       {
         "id": "RP-007",
         "course": "Biology",
         "group": "Monitor",
-        "title": "Stay current; avoid unnecessary Biology catch-up",
-        "short": "Unit 2 still shows Not Turned In with 50% in ParentVUE; later test or excusal remains optional pending teacher decision.",
         "date_label": "No strict recovery deadline supplied",
         "date": null,
         "date_kind": "monitor",
-        "status": "Needs verification",
-        "reason": "The teacher says Unit 4 went well and does not recommend catching up old work unnecessarily.",
-        "teacher_guidance": "Ms. Camire said Unit 2 can be taken later without a strict deadline or considered for excusal if necessary. She intends to correct the misleading Science Safety Agreement status; flexible at-home notes and practice are available.",
-        "next_step": "Ask whether Unit 2 will be taken later or excused; ParentVUE shows Not Turned In with 9.5 points/50%.",
-        "uncertainty": "Biology Nov17: 79.2% C+, one missing. Unit 2 score/status combination needs clarification; safety-form correction/excusal not confirmed.",
         "related_assignment_ids": [
           "bio-unit2",
           "bio-safety"
         ],
         "source_as_of": "2026-11-17",
-        "evidence": "PVS-20261117-Q2-BIO; ASG-106 and Nov13 teacher reply",
-        "historical_reference": "Original November 23, 2026 optional Unit 4 remediation date remains in the archived dates. On November 13, Ms. Camire said it is unnecessary for Janie."
+        "title": "Biology: stay current",
+        "short": "Confirm whether Unit 2 still needs attention. The earlier Unit 4 remediation was optional."
       }
     ]
-  },
-  "editorial_updated_on": "2026-11-18",
-  "editorial_update_basis": "Superintendent Nov 18 23:35 EST authenticated ParentVUE Q2 summaries (PVS-20261118-Q2) and selected Nov 18 ParentVUE / Schoology assignment evidence ASG-115–118; one changed grade and four reconciled/new assignment records. No unverified submissions promoted to completion.",
-  "site_updated_on": "2026-11-18",
-  "site_update_date_rule": "Update site_updated_on whenever HTML, JSON, or other published website files change; snapshot remains the date school records were actually checked."
+  }
 }
